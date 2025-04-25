@@ -199,20 +199,8 @@
       height: 100%;
     }
 
-    .scroll-image {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: auto;
-      opacity: 0;
-      will-change: opacity;
-    }
-
     .initial-image {
       position: relative;
-      opacity: 1;
-      will-change: opacity;
       mask-image: linear-gradient(to bottom, 
         rgba(0,0,0,1) 0%,
         rgba(0,0,0,1) 60%,
@@ -561,12 +549,6 @@
               class="w-full h-auto max-h-[90vh] object-contain lg:object-cover lg:pr-8 main-image initial-image"
               id="initialImage"
             />
-            <img
-              src="iphone-photo.png"
-              alt="iPhone sacando foto"
-              class="w-full h-auto max-h-[90vh] object-contain lg:object-cover lg:pr-8 main-image scroll-image"
-              id="scrollImage"
-            />
           </div>
         </div>
       </div>
@@ -631,30 +613,7 @@
 
   <script>
     document.addEventListener('DOMContentLoaded', function() {
-      const initialImage = document.getElementById('initialImage');
-      const scrollImage = document.getElementById('scrollImage');
-      const firstSection = document.querySelector('.container');
-      
-      function updateImagesOpacity() {
-        const rect = firstSection.getBoundingClientRect();
-        const sectionHeight = rect.height;
-        const scrollProgress = -rect.top / (sectionHeight * 0.5);
-        
-        // Limitamos el progreso entre 0 y 1
-        const progress = Math.max(0, Math.min(1, scrollProgress));
-        
-        // Aplicamos la opacidad inversa a cada imagen
-        initialImage.style.opacity = 1 - progress;
-        scrollImage.style.opacity = progress;
-      }
-
-      // Actualizamos en cada scroll
-      window.addEventListener('scroll', () => {
-        window.requestAnimationFrame(updateImagesOpacity);
-      });
-
-      // Actualización inicial
-      updateImagesOpacity();
+      // Script eliminado
     });
   </script>
 </body>
