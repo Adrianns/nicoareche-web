@@ -213,6 +213,20 @@
       position: relative;
       opacity: 1;
       will-change: opacity;
+      mask-image: linear-gradient(to bottom, 
+        rgba(0,0,0,1) 0%,
+        rgba(0,0,0,1) 60%,
+        rgba(0,0,0,0.8) 75%,
+        rgba(0,0,0,0.4) 85%,
+        rgba(0,0,0,0) 100%
+      );
+      -webkit-mask-image: linear-gradient(to bottom, 
+        rgba(0,0,0,1) 0%,
+        rgba(0,0,0,1) 60%,
+        rgba(0,0,0,0.8) 75%,
+        rgba(0,0,0,0.4) 85%,
+        rgba(0,0,0,0) 100%
+      );
     }
 
     .fade-out {
@@ -540,7 +554,7 @@
 
         <!-- Imagen de ilustración -->
         <div class="lg:absolute lg:right-0 lg:top-1/2 lg:transform lg:-translate-y-1/2 lg:w-1/2 xl:w-3/5 order-1 lg:order-2 flex items-center justify-center lg:h-full">
-          <div class="image-container">
+          <div class="image-container relative">
             <img
               src="sinfondo.png"
               alt="Ilustración inicial"
