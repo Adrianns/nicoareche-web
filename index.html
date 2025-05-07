@@ -171,20 +171,12 @@
       margin-bottom: 1rem;
       border-radius: 8px;
       overflow: hidden;
-      width: 100%;
-      max-width: 100%;
-      display: block;
-      margin-left: auto;
-      margin-right: auto;
     }
 
     .comparison-image {
       width: 100%;
       height: 300px;
       object-fit: cover;
-      object-position: center;
-      display: block;
-      margin: 0 auto;
     }
 
     /* Estilos para las cards */
@@ -194,6 +186,13 @@
       display: flex;
       justify-content: center;
       align-items: center;
+    }
+
+    img-comparison-slider {
+      border-radius: 8px;
+      overflow: hidden;
+      max-width: 350px;
+      width: 100%;
     }
 
     .card-content {
@@ -246,19 +245,18 @@
   <div class="content-wrapper min-h-screen">
     <!-- Primera sección -->
     <div class="container mx-auto px-4 py-8 md:py-16 relative">
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center w-full">
-        <!-- Imagen de ilustración -->
-        <div class="lg:absolute lg:right-0 lg:top-1/2 lg:transform lg:-translate-y-1/2 lg:w-1/2 xl:w-3/5 order-1 lg:order-2 flex items-center justify-center lg:h-full">
-          <div class="image-container relative">
-            <img
-              src="sinfondo.png"
-              alt="Ilustración inicial"
-              class="w-full h-auto max-h-[90vh] object-contain lg:object-cover lg:pr-8 main-image initial-image"
-              id="initialImage"
-            />
-          </div>
+      <!-- Imagen solo en mobile -->
+      <div class="block lg:hidden mb-8 w-full flex items-center justify-center">
+        <div class="image-container relative">
+          <img
+            src="sinfondo.png"
+            alt="Ilustración inicial"
+            class="w-full h-auto max-h-[90vh] object-contain main-image initial-image"
+            id="initialImageMobile"
+          />
         </div>
-
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center w-full">
         <!-- Texto y formulario -->
         <div class="space-y-6 max-w-xl order-2 lg:order-1">
           <h1 class="text-4xl md:text-5xl font-bold leading-tight text-white">
@@ -564,6 +562,18 @@
           <p class="text-sm text-gray-400">
             Dale clic al botón y empezá a sacar fotos como siempre soñaste, ¡con tu iPhone y sin complicarte!
           </p>
+        </div>
+
+        <!-- Imagen de ilustración solo en desktop -->
+        <div class="hidden lg:flex lg:absolute lg:right-0 lg:top-1/2 lg:transform lg:-translate-y-1/2 lg:w-1/2 xl:w-3/5 order-1 lg:order-2 items-center justify-center lg:h-full">
+          <div class="image-container relative">
+            <img
+              src="sinfondo.png"
+              alt="Ilustración inicial"
+              class="w-full h-auto max-h-[90vh] object-contain lg:object-cover lg:pr-8 main-image initial-image"
+              id="initialImageDesktop"
+            />
+          </div>
         </div>
       </div>
     </div>
