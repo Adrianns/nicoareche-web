@@ -171,18 +171,29 @@
       margin-bottom: 1rem;
       border-radius: 8px;
       overflow: hidden;
+      width: 100%;
+      max-width: 100%;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
     }
 
     .comparison-image {
       width: 100%;
       height: 300px;
       object-fit: cover;
+      object-position: center;
+      display: block;
+      margin: 0 auto;
     }
 
     /* Estilos para las cards */
     .card-slider {
       position: relative;
       margin-bottom: 1.5rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
     }
 
     .card-content {
@@ -236,6 +247,18 @@
     <!-- Primera sección -->
     <div class="container mx-auto px-4 py-8 md:py-16 relative">
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center w-full">
+        <!-- Imagen de ilustración -->
+        <div class="lg:absolute lg:right-0 lg:top-1/2 lg:transform lg:-translate-y-1/2 lg:w-1/2 xl:w-3/5 order-1 lg:order-2 flex items-center justify-center lg:h-full">
+          <div class="image-container relative">
+            <img
+              src="sinfondo.png"
+              alt="Ilustración inicial"
+              class="w-full h-auto max-h-[90vh] object-contain lg:object-cover lg:pr-8 main-image initial-image"
+              id="initialImage"
+            />
+          </div>
+        </div>
+
         <!-- Texto y formulario -->
         <div class="space-y-6 max-w-xl order-2 lg:order-1">
           <h1 class="text-4xl md:text-5xl font-bold leading-tight text-white">
@@ -542,18 +565,6 @@
             Dale clic al botón y empezá a sacar fotos como siempre soñaste, ¡con tu iPhone y sin complicarte!
           </p>
         </div>
-
-        <!-- Imagen de ilustración -->
-        <div class="lg:absolute lg:right-0 lg:top-1/2 lg:transform lg:-translate-y-1/2 lg:w-1/2 xl:w-3/5 order-1 lg:order-2 flex items-center justify-center lg:h-full">
-          <div class="image-container relative">
-            <img
-              src="sinfondo.png"
-              alt="Ilustración inicial"
-              class="w-full h-auto max-h-[90vh] object-contain lg:object-cover lg:pr-8 main-image initial-image"
-              id="initialImage"
-            />
-          </div>
-        </div>
       </div>
     </div>
 
@@ -568,8 +579,8 @@
         <div class="glass-effect p-8 rounded-xl">
           <div class="card-slider">
             <img-comparison-slider class="rounded-xl">
-              <img slot="first" class="comparison-image" src="https://images.unsplash.com/photo-1682695796954-bad0d0f59ff1?q=80&w=1200&auto=format&fit=crop" alt="Antes de aplicar composición" />
-              <img slot="second" class="comparison-image" src="https://images.unsplash.com/photo-1682695797221-8164ff1fafc9?q=80&w=1200&auto=format&fit=crop" alt="Después de aplicar composición" />
+              <img slot="first" class="comparison-image" src="WhatsApp Image 2025-04-27 at 13.30.18 (1).jpeg" alt="Antes de aplicar composición" />
+              <img slot="second" class="comparison-image" src="WhatsApp Image 2025-04-27 at 13.30.18.jpeg" alt="Después de aplicar composición" />
             </img-comparison-slider>
           </div>
           <div class="card-content">
@@ -581,8 +592,8 @@
         <div class="glass-effect p-8 rounded-xl">
           <div class="card-slider">
             <img-comparison-slider class="rounded-xl">
-              <img slot="first" class="comparison-image" src="https://images.unsplash.com/photo-1682695796954-bad0d0f59ff1?q=80&w=1200&auto=format&fit=crop" alt="Antes de controlar iluminación" />
-              <img slot="second" class="comparison-image" src="https://images.unsplash.com/photo-1682695797221-8164ff1fafc9?q=80&w=1200&auto=format&fit=crop" alt="Después de controlar iluminación" />
+              <img slot="first" class="comparison-image" src="WhatsApp Image 2025-05-02 at 01.17.55 (1).jpeg" alt="Antes de controlar iluminación" />
+              <img slot="second" class="comparison-image" src="WhatsApp Image 2025-05-02 at 01.17.55.jpeg" alt="Después de controlar iluminación" />
             </img-comparison-slider>
           </div>
           <div class="card-content">
@@ -594,8 +605,8 @@
         <div class="glass-effect p-8 rounded-xl">
           <div class="card-slider">
             <img-comparison-slider class="rounded-xl">
-              <img slot="first" class="comparison-image" src="https://images.unsplash.com/photo-1682695796954-bad0d0f59ff1?q=80&w=1200&auto=format&fit=crop" alt="Antes de edición" />
-              <img slot="second" class="comparison-image" src="https://images.unsplash.com/photo-1682695797221-8164ff1fafc9?q=80&w=1200&auto=format&fit=crop" alt="Después de edición" />
+              <img slot="first" class="comparison-image" src="WhatsApp Image 2025-04-27 at 13.30.46 (1).jpeg" alt="Antes de edición" />
+              <img slot="second" class="comparison-image" src="WhatsApp Image 2025-04-27 at 13.30.46.jpeg" alt="Después de edición" />
             </img-comparison-slider>
           </div>
           <div class="card-content">
