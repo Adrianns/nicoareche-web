@@ -101,11 +101,25 @@
 
       // Update toggle button
       this.elements.mobileToggle.setAttribute('aria-expanded', isOpen.toString());
+      this.elements.mobileToggle.setAttribute('aria-label', isOpen ? 'Cerrar menú' : 'Abrir menú');
 
-      // Update icon
-      const icon = this.elements.mobileToggle.querySelector('svg');
-      if (icon) {
-        icon.innerHTML = isOpen ? this.getCloseIcon() : this.getMenuIcon();
+      // Update icon by replacing the SVG element
+      const oldIcon = this.elements.mobileToggle.querySelector('svg');
+      if (oldIcon) {
+        const newIcon = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+        newIcon.setAttribute('class', 'w-6 h-6');
+        newIcon.setAttribute('fill', 'none');
+        newIcon.setAttribute('stroke', 'currentColor');
+        newIcon.setAttribute('viewBox', '0 0 24 24');
+
+        const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+        path.setAttribute('stroke-linecap', 'round');
+        path.setAttribute('stroke-linejoin', 'round');
+        path.setAttribute('stroke-width', '2');
+        path.setAttribute('d', isOpen ? 'M6 18L18 6M6 6l12 12' : 'M4 6h16M4 12h16M4 18h16');
+
+        newIcon.appendChild(path);
+        oldIcon.replaceWith(newIcon);
       }
 
       // Prevent body scroll when menu is open
@@ -182,17 +196,6 @@
       });
     },
 
-    getMenuIcon() {
-      return `
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
-      `;
-    },
-
-    getCloseIcon() {
-      return `
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-      `;
-    }
   };
 
   // ========================================
