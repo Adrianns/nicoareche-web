@@ -37,11 +37,31 @@
         </button>
       </nav>
     </div>
-    <nav id="mobileMenu" class="nav-mobile">
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div id="mobileMenuOverlay" class="nav-mobile-overlay"></div>
+
+  <!-- Mobile Menu Drawer -->
+  <nav id="mobileMenu" class="nav-mobile" aria-label="Menú móvil">
+    <div class="nav-mobile-header">
+      <span class="nav-logo">nicoareche</span>
+      <button id="mobileMenuClose" class="nav-mobile-close" aria-label="Cerrar menú">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+    <div class="nav-mobile-links">
       <a href="../index.html">Inicio</a>
       <a href="contacto.html">Contacto</a>
-    </nav>
-  </header>
+      <div class="nav-mobile-section">
+        <div class="nav-mobile-section-title">Legal</div>
+        <a href="../legal/privacidad.html">Privacidad</a>
+        <a href="../legal/aviso-legal.html">Aviso Legal</a>
+      </div>
+    </div>
+  </nav>
 
   <!-- Main Content -->
   <main id="main-content" class="main-content flex-1">
