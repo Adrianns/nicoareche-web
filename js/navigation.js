@@ -10,7 +10,9 @@
     elements: {
       header: null,
       mobileToggle: null,
+      mobileClose: null,
       mobileMenu: null,
+      mobileOverlay: null,
       dropdowns: []
     },
 
@@ -31,14 +33,26 @@
     cacheElements() {
       this.elements.header = document.querySelector('.nav-header');
       this.elements.mobileToggle = document.getElementById('mobileMenuToggle');
+      this.elements.mobileClose = document.getElementById('mobileMenuClose');
       this.elements.mobileMenu = document.getElementById('mobileMenu');
+      this.elements.mobileOverlay = document.getElementById('mobileMenuOverlay');
       this.elements.dropdowns = document.querySelectorAll('.nav-dropdown');
     },
 
     bindEvents() {
-      // Mobile menu toggle
+      // Mobile menu toggle (hamburger button)
       if (this.elements.mobileToggle) {
-        this.elements.mobileToggle.addEventListener('click', () => this.toggleMobileMenu());
+        this.elements.mobileToggle.addEventListener('click', () => this.openMobileMenu());
+      }
+
+      // Mobile menu close button
+      if (this.elements.mobileClose) {
+        this.elements.mobileClose.addEventListener('click', () => this.closeMobileMenu());
+      }
+
+      // Close on overlay click
+      if (this.elements.mobileOverlay) {
+        this.elements.mobileOverlay.addEventListener('click', () => this.closeMobileMenu());
       }
 
       // Close mobile menu on link click
@@ -55,20 +69,8 @@
         }
       });
 
-      // Close mobile menu when clicking outside
-      document.addEventListener('click', (e) => {
-        if (this.state.isMobileMenuOpen &&
-            !this.elements.mobileMenu.contains(e.target) &&
-            !this.elements.mobileToggle.contains(e.target)) {
-          this.closeMobileMenu();
-        }
-      });
-
       // Handle window resize
       window.addEventListener('resize', NicoAreche.debounce(() => this.handleResize(), 150));
-
-      // Handle scroll for header visibility (optional feature)
-      // window.addEventListener('scroll', () => this.handleScroll());
 
       // Keyboard navigation for dropdowns
       this.elements.dropdowns.forEach(dropdown => {
@@ -92,34 +94,19 @@
     },
 
     updateMobileMenu() {
-      if (!this.elements.mobileMenu || !this.elements.mobileToggle) return;
+      if (!this.elements.mobileMenu) return;
 
       const isOpen = this.state.isMobileMenuOpen;
 
-      // Update menu visibility
+      // Update menu and overlay visibility
       this.elements.mobileMenu.classList.toggle('is-open', isOpen);
+      if (this.elements.mobileOverlay) {
+        this.elements.mobileOverlay.classList.toggle('is-open', isOpen);
+      }
 
-      // Update toggle button
-      this.elements.mobileToggle.setAttribute('aria-expanded', isOpen.toString());
-      this.elements.mobileToggle.setAttribute('aria-label', isOpen ? 'Cerrar menú' : 'Abrir menú');
-
-      // Update icon by replacing the SVG element
-      const oldIcon = this.elements.mobileToggle.querySelector('svg');
-      if (oldIcon) {
-        const newIcon = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-        newIcon.setAttribute('class', 'w-6 h-6');
-        newIcon.setAttribute('fill', 'none');
-        newIcon.setAttribute('stroke', 'currentColor');
-        newIcon.setAttribute('viewBox', '0 0 24 24');
-
-        const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
-        path.setAttribute('stroke-linecap', 'round');
-        path.setAttribute('stroke-linejoin', 'round');
-        path.setAttribute('stroke-width', '2');
-        path.setAttribute('d', isOpen ? 'M6 18L18 6M6 6l12 12' : 'M4 6h16M4 12h16M4 18h16');
-
-        newIcon.appendChild(path);
-        oldIcon.replaceWith(newIcon);
+      // Update toggle button aria
+      if (this.elements.mobileToggle) {
+        this.elements.mobileToggle.setAttribute('aria-expanded', isOpen.toString());
       }
 
       // Prevent body scroll when menu is open
@@ -127,9 +114,9 @@
 
       // Focus management
       if (isOpen) {
-        const firstLink = this.elements.mobileMenu.querySelector('a');
-        if (firstLink) firstLink.focus();
-      } else {
+        const closeBtn = this.elements.mobileClose;
+        if (closeBtn) closeBtn.focus();
+      } else if (this.elements.mobileToggle) {
         this.elements.mobileToggle.focus();
       }
     },

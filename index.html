@@ -98,31 +98,53 @@
         </button>
       </nav>
     </div>
+  </header>
 
-    <!-- Mobile Menu -->
-    <nav id="mobileMenu" class="nav-mobile" aria-label="Menú móvil">
-      <div class="space-y-1">
-        <p class="px-4 py-2 text-sm font-semibold text-gray-400 uppercase tracking-wider">Servicios</p>
-        <a href="pages/industria.html">Industria y Comercio</a>
-        <a href="pages/bomberos.html">Habilitación Bomberos</a>
-        <a href="pages/dea.html">Desfibriladores DEA</a>
-        <a href="pages/domestica.html">Seguridad Doméstica</a>
-        <a href="pages/retencion-infantil.html">Retención Infantil</a>
-      </div>
-      <div class="mt-4 pt-4 border-t border-white/10">
-        <a href="pages/emergencias.html" class="text-red-400">Emergencias</a>
+  <!-- Mobile Menu Overlay (outside header for full page coverage) -->
+  <div id="mobileMenuOverlay" class="nav-mobile-overlay"></div>
+
+  <!-- Mobile Menu Drawer (outside header for full page coverage) -->
+  <nav id="mobileMenu" class="nav-mobile" aria-label="Menú móvil">
+    <!-- Drawer Header -->
+    <div class="nav-mobile-header">
+      <span class="nav-logo">nicoareche</span>
+      <button id="mobileMenuClose" class="nav-mobile-close" aria-label="Cerrar menú">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Navigation Links -->
+    <div class="nav-mobile-links">
+      <div class="nav-mobile-section-title">Servicios</div>
+      <a href="pages/industria.html">Industria y Comercio</a>
+      <a href="pages/bomberos.html">Habilitación Bomberos</a>
+      <a href="pages/dea.html">Desfibriladores DEA</a>
+      <a href="pages/domestica.html">Seguridad Doméstica</a>
+      <a href="pages/retencion-infantil.html">Retención Infantil</a>
+
+      <div class="nav-mobile-section">
+        <a href="pages/emergencias.html" class="nav-link-alert">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+          </svg>
+          Emergencias
+        </a>
         <a href="pages/descargas.html">Descargas</a>
         <a href="pages/tienda.html">Tienda</a>
         <a href="pages/sobre-mi.html">Sobre Mí</a>
         <a href="pages/contacto.html">Contacto</a>
       </div>
-      <div class="mt-4 pt-4 border-t border-white/10">
-        <a href="legal/privacidad.html" class="text-sm text-gray-400">Privacidad</a>
-        <a href="legal/cookies.html" class="text-sm text-gray-400">Cookies</a>
-        <a href="legal/aviso-legal.html" class="text-sm text-gray-400">Aviso Legal</a>
+
+      <div class="nav-mobile-section">
+        <div class="nav-mobile-section-title">Legal</div>
+        <a href="legal/privacidad.html">Privacidad</a>
+        <a href="legal/cookies.html">Cookies</a>
+        <a href="legal/aviso-legal.html">Aviso Legal</a>
       </div>
-    </nav>
-  </header>
+    </div>
+  </nav>
 
   <!-- Main Content -->
   <main id="main-content" class="main-content flex-1">
