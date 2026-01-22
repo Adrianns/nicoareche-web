@@ -1,0 +1,27 @@
+/* ========================================
+   THEME: INDUSTRIA
+   Gray technical palette for industry/commerce sections
+   ======================================== */
+
+body[data-theme="industria"] {
+  --color-accent: #6b7280;
+  --color-accent-hover: #4b5563;
+  --color-accent-light: #9ca3af;
+  --color-accent-rgb: 107, 114, 128;
+}
+
+/* Section-specific styles */
+body[data-theme="industria"] .hero-section {
+  background: linear-gradient(135deg,
+    rgba(107, 114, 128, 0.1) 0%,
+    rgba(75, 85, 99, 0.05) 100%
+  );
+}
+
+body[data-theme="industria"] .service-card .icon-wrapper {
+  background: linear-gradient(135deg,
+    rgba(107, 114, 128, 0.2) 0%,
+    rgba(75, 85, 99, 0.2) 100%
+  );
+  border-color: rgba(107, 114, 128, 0.3);
+}

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Asesoramiento para habilitación de bomberos en Uruguay. Locales comerciales y edificios de vivienda. Cumplimiento de normativa contra incendios.">
+
+  <title>Habilitación de Bomberos | nicoareche - Prevención de Riesgos</title>
+
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/themes/theme-bomberos.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: { colors: { 'accent': '#b91c1c' } } }
+    }
+  </script>
+</head>
+<body data-theme="bomberos" class="min-h-screen flex flex-col">
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- Header -->
+  <header class="nav-header">
+    <div class="container">
+      <nav class="nav-container">
+        <a href="../index.html" class="nav-logo">
+          <span class="text-xl font-bold">nicoareche</span>
+        </a>
+        <div class="nav-menu">
+          <div class="nav-dropdown">
+            <button class="nav-link">Servicios <svg class="w-4 h-4 ml-1 inline-block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></button>
+            <div class="nav-dropdown-content">
+              <a href="industria.html">Industria y Comercio</a>
+              <a href="bomberos.html">Habilitación Bomberos</a>
+              <a href="dea.html">Desfibriladores DEA</a>
+              <a href="domestica.html">Seguridad Doméstica</a>
+              <a href="retencion-infantil.html">Retención Infantil</a>
+            </div>
+          </div>
+          <a href="emergencias.html" class="nav-link nav-link-alert">Emergencias</a>
+          <a href="descargas.html" class="nav-link">Descargas</a>
+          <a href="sobre-mi.html" class="nav-link">Sobre Mí</a>
+          <a href="contacto.html" class="btn btn-primary btn-sm">Contacto</a>
+          <button id="darkModeToggle" class="nav-link p-2" aria-label="Cambiar tema">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+          </button>
+        </div>
+        <button id="mobileMenuToggle" class="nav-mobile-toggle" aria-label="Abrir menú">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </nav>
+    </div>
+    <nav id="mobileMenu" class="nav-mobile">
+      <a href="industria.html">Industria y Comercio</a>
+      <a href="bomberos.html">Habilitación Bomberos</a>
+      <a href="dea.html">Desfibriladores DEA</a>
+      <a href="domestica.html">Seguridad Doméstica</a>
+      <a href="retencion-infantil.html">Retención Infantil</a>
+      <div class="mt-4 pt-4 border-t border-white/10">
+        <a href="emergencias.html" class="text-red-400">Emergencias</a>
+        <a href="sobre-mi.html">Sobre Mí</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main-content flex-1">
+
+    <!-- Hero Section -->
+    <section class="hero-section py-16 md:py-24">
+      <div class="container">
+        <div class="max-w-3xl">
+          <span class="badge badge-bomberos mb-4">Habilitación de Bomberos</span>
+          <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-6">
+            Asesoramiento para Habilitación de Bomberos
+          </h1>
+          <p class="text-lg text-gray-400 mb-8">
+            Te acompaño en el proceso de habilitación de bomberos para tu local comercial o edificio de viviendas. Asesoramiento técnico para cumplir con la normativa vigente.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a href="contacto.html" class="btn btn-primary">Consultar</a>
+            <a href="#proceso" class="btn btn-secondary">Ver Proceso</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What is it Section -->
+    <section class="section py-16" style="background: var(--color-bg-secondary);">
+      <div class="container">
+        <div class="max-w-3xl mx-auto">
+          <h2 class="text-2xl font-bold mb-6">¿Qué es la habilitación de bomberos?</h2>
+          <div class="glass-card p-8 space-y-4 text-gray-300">
+            <p>
+              La habilitación de bomberos es un certificado emitido por la Dirección Nacional de Bomberos que acredita que un local comercial o edificio cumple con las normas de seguridad contra incendios establecidas en la normativa uruguaya.
+            </p>
+            <p>
+              Es un requisito obligatorio para:
+            </p>
+            <ul class="list-disc list-inside space-y-2 ml-4">
+              <li>Apertura de locales comerciales</li>
+              <li>Habilitación de edificios de vivienda</li>
+              <li>Renovación de permisos municipales</li>
+              <li>Cambios de giro comercial</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="proceso" class="section py-16">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">El Proceso</h2>
+          <p class="section-subtitle">Cómo te ayudo en cada etapa</p>
+        </div>
+
+        <div class="max-w-3xl mx-auto space-y-6">
+
+          <div class="glass-card p-6 flex gap-6 items-start">
+            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-red-900/30 flex items-center justify-center text-red-400 font-bold text-xl">1</div>
+            <div>
+              <h3 class="font-semibold text-lg mb-2">Evaluación Inicial</h3>
+              <p class="text-gray-400">Visito tu local o edificio para evaluar el estado actual y los requisitos específicos según el tipo de actividad y superficie.</p>
+            </div>
+          </div>
+
+          <div class="glass-card p-6 flex gap-6 items-start">
+            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-red-900/30 flex items-center justify-center text-red-400 font-bold text-xl">2</div>
+            <div>
+              <h3 class="font-semibold text-lg mb-2">Informe de Adecuación</h3>
+              <p class="text-gray-400">Elaboro un informe detallado indicando qué modificaciones o instalaciones son necesarias para cumplir con la normativa.</p>
+            </div>
+          </div>
+
+          <div class="glass-card p-6 flex gap-6 items-start">
+            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-red-900/30 flex items-center justify-center text-red-400 font-bold text-xl">3</div>
+            <div>
+              <h3 class="font-semibold text-lg mb-2">Acompañamiento en Obras</h3>
+              <p class="text-gray-400">Te asesoro durante la ejecución de las mejoras necesarias, asegurando que cumplan con los requisitos técnicos.</p>
+            </div>
+          </div>
+
+          <div class="glass-card p-6 flex gap-6 items-start">
+            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-red-900/30 flex items-center justify-center text-red-400 font-bold text-xl">4</div>
+            <div>
+              <h3 class="font-semibold text-lg mb-2">Gestión del Trámite</h3>
+              <p class="text-gray-400">Preparo la documentación técnica necesaria y te guío en la presentación ante la Dirección Nacional de Bomberos.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Types Section -->
+    <section class="section py-16" style="background: var(--color-bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Tipos de Habilitación</h2>
+          <p class="section-subtitle">Según el tipo de establecimiento</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+
+          <div class="glass-card p-6">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="w-12 h-12 rounded-lg bg-red-900/30 flex items-center justify-center">
+                <svg class="w-6 h-6 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                </svg>
+              </div>
+              <h3 class="font-semibold text-lg">Locales Comerciales</h3>
+            </div>
+            <ul class="text-gray-400 space-y-2 text-sm">
+              <li>• Comercios minoristas</li>
+              <li>• Oficinas y estudios</li>
+              <li>• Restaurantes y bares</li>
+              <li>• Gimnasios y centros deportivos</li>
+              <li>• Centros educativos</li>
+            </ul>
+          </div>
+
+          <div class="glass-card p-6">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="w-12 h-12 rounded-lg bg-red-900/30 flex items-center justify-center">
+                <svg class="w-6 h-6 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+                </svg>
+              </div>
+              <h3 class="font-semibold text-lg">Edificios de Vivienda</h3>
+            </div>
+            <ul class="text-gray-400 space-y-2 text-sm">
+              <li>• Edificios nuevos</li>
+              <li>• Regularización de existentes</li>
+              <li>• Renovación de habilitación</li>
+              <li>• Ampliaciones</li>
+              <li>• Cambios de uso</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Disclaimer -->
+    <section class="section py-8">
+      <div class="container">
+        <div class="max-w-3xl mx-auto">
+          <div class="disclaimer disclaimer-warning">
+            <strong>Importante</strong>
+            <p>
+              El servicio consiste en asesoramiento técnico para facilitar el cumplimiento de la normativa. La habilitación es otorgada exclusivamente por la Dirección Nacional de Bomberos. El profesional actúa como facilitador del proceso, sin responsabilidad sobre las decisiones del organismo competente.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section py-16">
+      <div class="container">
+        <div class="max-w-2xl mx-auto text-center">
+          <h2 class="text-2xl md:text-3xl font-bold mb-4">¿Necesitás la habilitación de bomberos?</h2>
+          <p class="text-gray-400 mb-8">
+            Consultame sin compromiso. Te explico el proceso y los requisitos específicos para tu caso.
+          </p>
+          <a href="contacto.html" class="btn btn-primary btn-lg">
+            Solicitar Asesoramiento
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="nav-logo mb-4 inline-block"><span class="text-xl font-bold">nicoareche</span></a>
+          <p>Especialista en prevención de riesgos laborales y seguridad integral. Uruguay.</p>
+        </div>
+        <div>
+          <h4>Servicios</h4>
+          <ul class="footer-links">
+            <li><a href="industria.html">Industria y Comercio</a></li>
+            <li><a href="bomberos.html">Habilitación Bomberos</a></li>
+            <li><a href="dea.html">Desfibriladores DEA</a></li>
+            <li><a href="domestica.html">Seguridad Doméstica</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Recursos</h4>
+          <ul class="footer-links">
+            <li><a href="emergencias.html">Guía de Emergencias</a></li>
+            <li><a href="descargas.html">Material Educativo</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul class="footer-links">
+            <li><a href="../legal/privacidad.html">Privacidad</a></li>
+            <li><a href="../legal/cookies.html">Cookies</a></li>
+            <li><a href="../legal/aviso-legal.html">Aviso Legal</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 nicoareche - Prevención de Riesgos</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/navigation.js"></script>
+</body>
+</html>

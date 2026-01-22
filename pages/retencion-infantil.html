@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Asesoramiento profesional en sistemas de retención infantil (SRI) para vehículos en Uruguay. Sillas de auto, instalación correcta y normativa.">
+
+  <title>Retención Infantil | nicoareche - Prevención de Riesgos</title>
+
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/themes/theme-infantil.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: { colors: { 'accent': '#0ea5e9', 'accent-secondary': '#8b5cf6' } } }
+    }
+  </script>
+</head>
+<body data-theme="infantil" class="min-h-screen flex flex-col">
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- Header -->
+  <header class="nav-header">
+    <div class="container">
+      <nav class="nav-container">
+        <a href="../index.html" class="nav-logo">
+          <span class="text-xl font-bold">nicoareche</span>
+        </a>
+        <div class="nav-menu">
+          <div class="nav-dropdown">
+            <button class="nav-link">Servicios <svg class="w-4 h-4 ml-1 inline-block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></button>
+            <div class="nav-dropdown-content">
+              <a href="industria.html">Industria y Comercio</a>
+              <a href="bomberos.html">Habilitación Bomberos</a>
+              <a href="dea.html">Desfibriladores DEA</a>
+              <a href="domestica.html">Seguridad Doméstica</a>
+              <a href="retencion-infantil.html">Retención Infantil</a>
+            </div>
+          </div>
+          <a href="emergencias.html" class="nav-link nav-link-alert">Emergencias</a>
+          <a href="descargas.html" class="nav-link">Descargas</a>
+          <a href="sobre-mi.html" class="nav-link">Sobre Mí</a>
+          <a href="contacto.html" class="btn btn-primary btn-sm">Contacto</a>
+          <button id="darkModeToggle" class="nav-link p-2" aria-label="Cambiar tema">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+          </button>
+        </div>
+        <button id="mobileMenuToggle" class="nav-mobile-toggle" aria-label="Abrir menú">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </nav>
+    </div>
+    <nav id="mobileMenu" class="nav-mobile">
+      <a href="industria.html">Industria y Comercio</a>
+      <a href="bomberos.html">Habilitación Bomberos</a>
+      <a href="dea.html">Desfibriladores DEA</a>
+      <a href="domestica.html">Seguridad Doméstica</a>
+      <a href="retencion-infantil.html">Retención Infantil</a>
+      <div class="mt-4 pt-4 border-t border-white/10">
+        <a href="emergencias.html" class="text-red-400">Emergencias</a>
+        <a href="sobre-mi.html">Sobre Mí</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main-content flex-1">
+
+    <!-- Hero Section -->
+    <section class="hero-section py-16 md:py-24">
+      <div class="container">
+        <div class="max-w-3xl">
+          <span class="badge badge-infantil mb-4">Retención Infantil</span>
+          <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-6">
+            Sistemas de Retención Infantil
+          </h1>
+          <p class="text-lg text-gray-400 mb-8">
+            Asesoramiento profesional para la correcta selección, instalación y uso de sillas de auto para niños. Porque su seguridad no es negociable.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a href="contacto.html" class="btn btn-primary">Solicitar Asesoramiento</a>
+            <a href="#grupos" class="btn btn-secondary">Ver Grupos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Section -->
+    <section class="section py-16" style="background: var(--color-bg-secondary);">
+      <div class="container">
+        <div class="max-w-3xl mx-auto">
+          <h2 class="text-2xl font-bold mb-6">¿Por qué es tan importante?</h2>
+          <div class="glass-card p-8 space-y-4 text-gray-300">
+            <p>
+              Un sistema de retención infantil (SRI) correctamente instalado puede reducir hasta en un <strong class="text-sky-400">80%</strong> el riesgo de lesiones graves en caso de accidente.
+            </p>
+            <p>
+              Sin embargo, estudios muestran que <strong class="text-violet-400">7 de cada 10 sillas</strong> están mal instaladas, lo que reduce drásticamente su efectividad protectora.
+            </p>
+            <div class="bg-white/5 rounded-lg p-4 mt-6">
+              <p class="text-sm">
+                <strong>En Uruguay:</strong> La Ley 19.061 establece que los menores de 12 años deben viajar en el asiento trasero utilizando el sistema de retención apropiado para su peso y talla.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Groups Section -->
+    <section id="grupos" class="section py-16">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Grupos de Sillas</h2>
+          <p class="section-subtitle">Cada etapa tiene su sistema adecuado</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+
+          <div class="glass-card p-6 border-l-4 border-sky-500">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="w-14 h-14 rounded-full bg-sky-900/30 flex items-center justify-center">
+                <span class="text-2xl">👶</span>
+              </div>
+              <div>
+                <h3 class="font-semibold text-lg">Grupo 0 / 0+</h3>
+                <p class="text-sm text-sky-400">Recién nacido - ~13 kg</p>
+              </div>
+            </div>
+            <ul class="text-gray-400 space-y-2 text-sm">
+              <li>• Huevito o silla a contramarcha</li>
+              <li>• Siempre mirando hacia atrás</li>
+              <li>• Base con cinturón o ISOFIX</li>
+              <li>• Posición más reclinada</li>
+            </ul>
+            <div class="mt-4 p-3 bg-sky-900/20 rounded text-xs text-gray-300">
+              <strong>Clave:</strong> A contramarcha el mayor tiempo posible
+            </div>
+          </div>
+
+          <div class="glass-card p-6 border-l-4 border-violet-500">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="w-14 h-14 rounded-full bg-violet-900/30 flex items-center justify-center">
+                <span class="text-2xl">🧒</span>
+              </div>
+              <div>
+                <h3 class="font-semibold text-lg">Grupo 1</h3>
+                <p class="text-sm text-violet-400">~9 kg - 18 kg</p>
+              </div>
+            </div>
+            <ul class="text-gray-400 space-y-2 text-sm">
+              <li>• Silla con arnés de 5 puntos</li>
+              <li>• Preferentemente a contramarcha</li>
+              <li>• Fijación ISOFIX o cinturón</li>
+              <li>• Arnés bien ajustado</li>
+            </ul>
+            <div class="mt-4 p-3 bg-violet-900/20 rounded text-xs text-gray-300">
+              <strong>Clave:</strong> Arnés a la altura del hombro
+            </div>
+          </div>
+
+          <div class="glass-card p-6 border-l-4 border-sky-500">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="w-14 h-14 rounded-full bg-sky-900/30 flex items-center justify-center">
+                <span class="text-2xl">👦</span>
+              </div>
+              <div>
+                <h3 class="font-semibold text-lg">Grupo 2</h3>
+                <p class="text-sm text-sky-400">~15 kg - 25 kg</p>
+              </div>
+            </div>
+            <ul class="text-gray-400 space-y-2 text-sm">
+              <li>• Silla con respaldo alto</li>
+              <li>• Uso del cinturón del vehículo</li>
+              <li>• Guías para el cinturón</li>
+              <li>• Protección lateral</li>
+            </ul>
+            <div class="mt-4 p-3 bg-sky-900/20 rounded text-xs text-gray-300">
+              <strong>Clave:</strong> Cinturón sobre clavícula, no cuello
+            </div>
+          </div>
+
+          <div class="glass-card p-6 border-l-4 border-violet-500">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="w-14 h-14 rounded-full bg-violet-900/30 flex items-center justify-center">
+                <span class="text-2xl">🧑</span>
+              </div>
+              <div>
+                <h3 class="font-semibold text-lg">Grupo 3</h3>
+                <p class="text-sm text-violet-400">~22 kg - 36 kg</p>
+              </div>
+            </div>
+            <ul class="text-gray-400 space-y-2 text-sm">
+              <li>• Booster con respaldo (preferido)</li>
+              <li>• O alzador sin respaldo (>125 cm)</li>
+              <li>• Cinturón del vehículo</li>
+              <li>• Hasta ~150 cm de altura</li>
+            </ul>
+            <div class="mt-4 p-3 bg-violet-900/20 rounded text-xs text-gray-300">
+              <strong>Clave:</strong> Que el cinturón quede bien posicionado
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section py-16" style="background: var(--color-bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">¿Cómo puedo ayudarte?</h2>
+          <p class="section-subtitle">Servicios de asesoramiento</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+
+          <div class="glass-card p-6 text-center">
+            <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-br from-sky-900/30 to-violet-900/30 flex items-center justify-center">
+              <svg class="w-8 h-8 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/>
+              </svg>
+            </div>
+            <h3 class="font-semibold text-lg mb-2">Asesoramiento de Compra</h3>
+            <p class="text-gray-400 text-sm">
+              Te ayudo a elegir la silla adecuada según la edad, peso y talla de tu hijo, y la compatibilidad con tu vehículo.
+            </p>
+          </div>
+
+          <div class="glass-card p-6 text-center">
+            <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-br from-sky-900/30 to-violet-900/30 flex items-center justify-center">
+              <svg class="w-8 h-8 text-violet-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+            </div>
+            <h3 class="font-semibold text-lg mb-2">Verificación de Instalación</h3>
+            <p class="text-gray-400 text-sm">
+              Reviso tu silla actual para verificar que esté correctamente instalada y ajustada. Corrijo errores comunes.
+            </p>
+          </div>
+
+          <div class="glass-card p-6 text-center">
+            <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-br from-sky-900/30 to-violet-900/30 flex items-center justify-center">
+              <svg class="w-8 h-8 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+              </svg>
+            </div>
+            <h3 class="font-semibold text-lg mb-2">Capacitación</h3>
+            <p class="text-gray-400 text-sm">
+              Te enseño a instalar y ajustar la silla correctamente, para que puedas hacerlo con confianza cada vez.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Common Mistakes -->
+    <section class="section py-16">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Errores Comunes</h2>
+          <p class="section-subtitle">Lo que veo frecuentemente</p>
+        </div>
+
+        <div class="max-w-3xl mx-auto space-y-4">
+
+          <div class="glass-card p-4 flex gap-4 items-start">
+            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-red-900/30 flex items-center justify-center">
+              <svg class="w-4 h-4 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+              </svg>
+            </div>
+            <div>
+              <h4 class="font-medium">Arnés demasiado holgado</h4>
+              <p class="text-sm text-gray-400">No debe caber más de un dedo entre el arnés y el hombro del niño.</p>
+            </div>
+          </div>
+
+          <div class="glass-card p-4 flex gap-4 items-start">
+            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-red-900/30 flex items-center justify-center">
+              <svg class="w-4 h-4 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+              </svg>
+            </div>
+            <div>
+              <h4 class="font-medium">Cambio prematuro de grupo</h4>
+              <p class="text-sm text-gray-400">Pasar al siguiente grupo antes de que el niño supere los límites del actual.</p>
+            </div>
+          </div>
+
+          <div class="glass-card p-4 flex gap-4 items-start">
+            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-red-900/30 flex items-center justify-center">
+              <svg class="w-4 h-4 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+              </svg>
+            </div>
+            <div>
+              <h4 class="font-medium">Silla suelta o mal fijada</h4>
+              <p class="text-sm text-gray-400">La silla no debe moverse más de 2-3 cm en ninguna dirección.</p>
+            </div>
+          </div>
+
+          <div class="glass-card p-4 flex gap-4 items-start">
+            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-red-900/30 flex items-center justify-center">
+              <svg class="w-4 h-4 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+              </svg>
+            </div>
+            <div>
+              <h4 class="font-medium">Ropa de abrigo voluminosa</h4>
+              <p class="text-sm text-gray-400">Las camperas gruesas impiden el ajuste correcto del arnés.</p>
+            </div>
+          </div>
+
+          <div class="glass-card p-4 flex gap-4 items-start">
+            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-red-900/30 flex items-center justify-center">
+              <svg class="w-4 h-4 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+              </svg>
+            </div>
+            <div>
+              <h4 class="font-medium">Girar a favor de la marcha muy pronto</h4>
+              <p class="text-sm text-gray-400">Idealmente mantener a contramarcha hasta los 4 años o más.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Disclaimer -->
+    <section class="section py-8">
+      <div class="container">
+        <div class="max-w-3xl mx-auto">
+          <div class="disclaimer disclaimer-info">
+            <strong>Importante</strong>
+            <p>
+              El asesoramiento en sistemas de retención infantil tiene carácter educativo. No reemplazo el manual del fabricante de la silla ni del vehículo. La responsabilidad final sobre la correcta instalación y uso corresponde a los padres o tutores del menor.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section py-16" style="background: var(--color-bg-secondary);">
+      <div class="container">
+        <div class="max-w-2xl mx-auto text-center">
+          <h2 class="text-2xl md:text-3xl font-bold mb-4">¿Tenés dudas sobre la silla de tu hijo?</h2>
+          <p class="text-gray-400 mb-8">
+            Consultame sin compromiso. Puedo verificar tu instalación actual o asesorarte para una nueva compra.
+          </p>
+          <a href="contacto.html" class="btn btn-primary btn-lg">
+            Solicitar Asesoramiento
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="nav-logo mb-4 inline-block"><span class="text-xl font-bold">nicoareche</span></a>
+          <p>Especialista en prevención de riesgos laborales y seguridad integral. Uruguay.</p>
+        </div>
+        <div>
+          <h4>Servicios</h4>
+          <ul class="footer-links">
+            <li><a href="industria.html">Industria y Comercio</a></li>
+            <li><a href="bomberos.html">Habilitación Bomberos</a></li>
+            <li><a href="dea.html">Desfibriladores DEA</a></li>
+            <li><a href="domestica.html">Seguridad Doméstica</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Recursos</h4>
+          <ul class="footer-links">
+            <li><a href="emergencias.html">Guía de Emergencias</a></li>
+            <li><a href="descargas.html">Material Educativo</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul class="footer-links">
+            <li><a href="../legal/privacidad.html">Privacidad</a></li>
+            <li><a href="../legal/cookies.html">Cookies</a></li>
+            <li><a href="../legal/aviso-legal.html">Aviso Legal</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 nicoareche - Prevención de Riesgos</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/navigation.js"></script>
+</body>
+</html>

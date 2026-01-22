@@ -1,0 +1,53 @@
+/* ========================================
+   THEME: DEA (Desfibriladores)
+   Functional yellow palette for medical device sections
+   ======================================== */
+
+body[data-theme="dea"] {
+  --color-accent: #ca8a04;
+  --color-accent-hover: #a16207;
+  --color-accent-light: #eab308;
+  --color-accent-rgb: 202, 138, 4;
+}
+
+/* Section-specific styles */
+body[data-theme="dea"] .hero-section {
+  background: linear-gradient(135deg,
+    rgba(202, 138, 4, 0.1) 0%,
+    rgba(161, 98, 7, 0.05) 100%
+  );
+}
+
+body[data-theme="dea"] .service-card .icon-wrapper {
+  background: linear-gradient(135deg,
+    rgba(202, 138, 4, 0.2) 0%,
+    rgba(234, 179, 8, 0.2) 100%
+  );
+  border-color: rgba(202, 138, 4, 0.3);
+}
+
+/* Medical device specific styles */
+body[data-theme="dea"] .device-status {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--radius-full);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+body[data-theme="dea"] .device-status.active {
+  background: rgba(34, 197, 94, 0.2);
+  color: #22c55e;
+}
+
+body[data-theme="dea"] .device-status.warning {
+  background: rgba(234, 179, 8, 0.2);
+  color: #eab308;
+}
+
+body[data-theme="dea"] .device-status.expired {
+  background: rgba(239, 68, 68, 0.2);
+  color: #ef4444;
+}

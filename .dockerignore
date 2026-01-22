@@ -1,0 +1,24 @@
+# Git
+.git
+.gitignore
+
+# Claude
+.claude
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation
+README.md
+*.md
+
+# Docker files (will be removed anyway)
+Dockerfile
+docker-compose.yml

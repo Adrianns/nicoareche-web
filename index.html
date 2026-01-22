@@ -1,459 +1,372 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Especialista en Prevención de Riesgos Laborales</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Servicios profesionales de prevención de riesgos laborales y seguridad integral. Asesoramiento para empresas, hogares y situaciones de emergencia.">
+  <meta name="author" content="nicoareche">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="nicoareche - Prevención de Riesgos">
+  <meta property="og:description" content="Servicios profesionales de prevención de riesgos laborales y seguridad integral.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_UY">
+
+  <title>nicoareche - Prevención de Riesgos y Seguridad Integral</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+
+  <!-- Tailwind CSS (CDN for development) -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <style>
-    @keyframes gradientAnimation {
-      0% {
-        background-position: 0% 50%;
-      }
-      50% {
-        background-position: 100% 50%;
-      }
-      100% {
-        background-position: 0% 50%;
-      }
-    }
-
-    @keyframes shimmer {
-      0% {
-        background-position: -100% 0;
-      }
-      100% {
-        background-position: 200% 0;
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'industria': '#6b7280',
+            'bomberos': '#b91c1c',
+            'dea': '#ca8a04',
+            'domestica': '#0d9488',
+            'infantil': '#0ea5e9',
+            'emergencias': '#ef4444',
+          }
+        }
       }
     }
-
-    @keyframes float {
-      0%, 100% {
-        transform: translateY(0px);
-      }
-      50% {
-        transform: translateY(-10px);
-      }
-    }
-
-    @keyframes pulse-glow {
-      0%, 100% {
-        box-shadow: 0 0 20px rgba(34, 197, 94, 0.3);
-      }
-      50% {
-        box-shadow: 0 0 40px rgba(34, 197, 94, 0.6);
-      }
-    }
-
-    .gradient-overlay {
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      background:
-        radial-gradient(80% 80% at 50% 50%, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.9) 100%),
-        radial-gradient(circle at 30% 20%, rgba(0, 82, 147, 0.3), transparent 50%),
-        radial-gradient(circle at 70% 80%, rgba(34, 197, 94, 0.2), transparent 50%),
-        radial-gradient(circle at 90% 10%, rgba(0, 51, 102, 0.3), transparent 50%);
-      pointer-events: none;
-      z-index: 1;
-    }
-
-    .animated-bg {
-      background: linear-gradient(
-        125deg,
-        #003366,
-        #005293,
-        #1a365d,
-        #064e3b,
-        #003366
-      );
-      background-size: 200% 200%;
-      animation: gradientAnimation 15s ease infinite;
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      z-index: 0;
-      opacity: 0.9;
-    }
-
-    .content-wrapper {
-      position: relative;
-      z-index: 2;
-      backdrop-filter: blur(50px);
-      -webkit-backdrop-filter: blur(50px);
-    }
-
-    .glass-effect {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-    }
-
-    .safety-button {
-      background: linear-gradient(135deg, #22c55e 0%, #16a34a 50%, #15803d 100%);
-      color: white;
-      position: relative;
-      overflow: hidden;
-      transition: all 0.5s ease;
-      z-index: 1;
-      border: none;
-      animation: pulse-glow 3s infinite;
-    }
-
-    .safety-button::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: -100%;
-      width: 100%;
-      height: 100%;
-      background: linear-gradient(
-        90deg,
-        transparent,
-        rgba(255, 255, 255, 0.3),
-        transparent
-      );
-      transition: left 0.7s ease;
-      z-index: -1;
-    }
-
-    .safety-button:hover::before {
-      left: 100%;
-    }
-
-    .safety-button:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 0 25px rgba(34, 197, 94, 0.5);
-    }
-
-    .icon-card {
-      transition: all 0.3s ease;
-    }
-
-    .icon-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 10px 40px rgba(34, 197, 94, 0.2);
-    }
-
-    .service-icon {
-      width: 80px;
-      height: 80px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin: 0 auto 1.5rem;
-      background: linear-gradient(135deg, rgba(34, 197, 94, 0.2) 0%, rgba(0, 82, 147, 0.2) 100%);
-      border: 2px solid rgba(34, 197, 94, 0.3);
-      animation: float 3s ease-in-out infinite;
-    }
-
-    .service-icon span {
-      font-size: 2.5rem;
-    }
-
-    .stat-number {
-      background: linear-gradient(135deg, #22c55e, #3b82f6);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    .check-icon {
-      color: #22c55e;
-    }
-
-    .hero-badge {
-      background: linear-gradient(135deg, rgba(34, 197, 94, 0.2) 0%, rgba(59, 130, 246, 0.2) 100%);
-      border: 1px solid rgba(34, 197, 94, 0.3);
-    }
-
-    .main-image {
-      position: relative;
-      z-index: 10;
-    }
-
-    .image-container {
-      position: relative;
-      width: 100%;
-      height: 100%;
-    }
-
-    .trust-badge {
-      background: rgba(34, 197, 94, 0.1);
-      border: 1px solid rgba(34, 197, 94, 0.3);
-    }
-  </style>
+  </script>
 </head>
-<body class="min-h-screen relative overflow-x-hidden">
-  <!-- Animated Background -->
-  <div class="animated-bg"></div>
-  <div class="gradient-overlay"></div>
+<body class="min-h-screen flex flex-col">
+  <!-- Skip Link for Accessibility -->
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
 
-  <div class="content-wrapper min-h-screen">
+  <!-- Header / Navigation -->
+  <header class="nav-header">
+    <div class="container">
+      <nav class="nav-container">
+        <!-- Logo -->
+        <a href="/" class="nav-logo">
+          <span class="text-xl font-bold">nicoareche</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <div class="nav-menu">
+          <!-- Services Dropdown -->
+          <div class="nav-dropdown">
+            <button class="nav-link" aria-expanded="false" aria-haspopup="true">
+              Servicios
+              <svg class="w-4 h-4 ml-1 inline-block" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div class="nav-dropdown-content">
+              <a href="pages/industria.html">Industria y Comercio</a>
+              <a href="pages/bomberos.html">Habilitación Bomberos</a>
+              <a href="pages/dea.html">Desfibriladores DEA</a>
+              <a href="pages/domestica.html">Seguridad Doméstica</a>
+              <a href="pages/retencion-infantil.html">Retención Infantil</a>
+            </div>
+          </div>
+
+          <a href="pages/emergencias.html" class="nav-link nav-link-alert">
+            <svg class="w-4 h-4 inline-block mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+            </svg>
+            Emergencias
+          </a>
+
+          <a href="pages/descargas.html" class="nav-link">Descargas</a>
+          <a href="pages/tienda.html" class="nav-link">Tienda</a>
+          <a href="pages/sobre-mi.html" class="nav-link">Sobre Mí</a>
+          <a href="pages/contacto.html" class="btn btn-primary btn-sm">Contacto</a>
+
+          <!-- Dark Mode Toggle -->
+          <button id="darkModeToggle" class="nav-link p-2" aria-label="Cambiar tema">
+            <svg class="w-5 h-5 icon-sun" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuToggle" class="nav-mobile-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </nav>
+    </div>
+
+    <!-- Mobile Menu -->
+    <nav id="mobileMenu" class="nav-mobile" aria-label="Menú móvil">
+      <div class="space-y-1">
+        <p class="px-4 py-2 text-sm font-semibold text-gray-400 uppercase tracking-wider">Servicios</p>
+        <a href="pages/industria.html">Industria y Comercio</a>
+        <a href="pages/bomberos.html">Habilitación Bomberos</a>
+        <a href="pages/dea.html">Desfibriladores DEA</a>
+        <a href="pages/domestica.html">Seguridad Doméstica</a>
+        <a href="pages/retencion-infantil.html">Retención Infantil</a>
+      </div>
+      <div class="mt-4 pt-4 border-t border-white/10">
+        <a href="pages/emergencias.html" class="text-red-400">Emergencias</a>
+        <a href="pages/descargas.html">Descargas</a>
+        <a href="pages/tienda.html">Tienda</a>
+        <a href="pages/sobre-mi.html">Sobre Mí</a>
+        <a href="pages/contacto.html">Contacto</a>
+      </div>
+      <div class="mt-4 pt-4 border-t border-white/10">
+        <a href="legal/privacidad.html" class="text-sm text-gray-400">Privacidad</a>
+        <a href="legal/cookies.html" class="text-sm text-gray-400">Cookies</a>
+        <a href="legal/aviso-legal.html" class="text-sm text-gray-400">Aviso Legal</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main-content flex-1">
+
     <!-- Hero Section -->
-    <div class="container mx-auto px-4 py-8 md:py-16 relative">
-      <!-- Image for mobile only -->
-      <div class="block lg:hidden mb-8 w-full flex items-center justify-center">
-        <div class="image-container relative">
-          <img
-            src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=800&q=80"
-            alt="Especialista en Prevención de Riesgos"
-            class="w-full h-auto max-h-[70vh] object-cover rounded-2xl main-image"
-            id="initialImageMobile"
-          />
-        </div>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center w-full">
-        <!-- Text content -->
-        <div class="space-y-6 max-w-xl order-2 lg:order-1">
-          <!-- Badge -->
-          <div class="inline-block hero-badge px-4 py-2 rounded-full">
-            <span class="text-green-400 text-sm font-medium">Experto Certificado en Seguridad Laboral</span>
-          </div>
-
-          <h1 class="text-4xl md:text-5xl font-bold leading-tight text-white">
-            Protegé tu Empresa con Prevención de Riesgos Profesional
+    <section class="section py-16 md:py-24">
+      <div class="container">
+        <div class="max-w-3xl mx-auto text-center">
+          <span class="badge badge-accent mb-4">Prevención Profesional</span>
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+            Prevención de Riesgos y Seguridad Integral
           </h1>
-
-          <p class="text-lg text-gray-300 mb-6">
-            Transformá tu lugar de trabajo en un ambiente seguro y productivo. Cumplí con la normativa vigente y protegé lo más valioso: tu equipo.
+          <p class="text-lg md:text-xl text-gray-400 mb-8 max-w-2xl mx-auto">
+            Protegé tu empresa, tu hogar y tu familia. Asesoramiento profesional en prevención de riesgos laborales, seguridad doméstica y emergencias.
           </p>
-
-          <h2 class="text-2xl md:text-3xl font-bold text-white mb-4">
-            SEGURIDAD LABORAL QUE GENERA RESULTADOS
-          </h2>
-
-          <p class="text-lg text-gray-300 mb-6">
-            Más de 10 años de experiencia asesorando empresas en prevención de riesgos, higiene industrial y seguridad ocupacional.
-          </p>
-
-          <!-- Stats -->
-          <div class="flex flex-wrap gap-6 mb-8">
-            <div class="text-center">
-              <p class="text-3xl font-bold stat-number">+150</p>
-              <p class="text-gray-400 text-sm">Empresas Asesoradas</p>
-            </div>
-            <div class="text-center">
-              <p class="text-3xl font-bold stat-number">98%</p>
-              <p class="text-gray-400 text-sm">Tasa de Cumplimiento</p>
-            </div>
-            <div class="text-center">
-              <p class="text-3xl font-bold stat-number">-75%</p>
-              <p class="text-gray-400 text-sm">Reducción de Accidentes</p>
-            </div>
-          </div>
-
-          <!-- Benefits list -->
-          <div class="space-y-6 mb-8">
-            <h3 class="text-xl font-bold text-white">MIS SERVICIOS INCLUYEN:</h3>
-            <div class="space-y-4">
-              <div class="flex items-start space-x-3">
-                <span class="check-icon text-xl">✅</span>
-                <div>
-                  <p class="text-white font-semibold">Evaluación integral de riesgos laborales</p>
-                  <p class="text-gray-300">Identifico peligros potenciales y evalúo los riesgos específicos de tu industria para crear un plan de acción efectivo.</p>
-                </div>
-              </div>
-              <div class="flex items-start space-x-3">
-                <span class="check-icon text-xl">✅</span>
-                <div>
-                  <p class="text-white font-semibold">Capacitaciones personalizadas para tu equipo</p>
-                  <p class="text-gray-300">Formación práctica en seguridad, uso de EPP, primeros auxilios y protocolos de emergencia adaptados a tu empresa.</p>
-                </div>
-              </div>
-              <div class="flex items-start space-x-3">
-                <span class="check-icon text-xl">✅</span>
-                <div>
-                  <p class="text-white font-semibold">Gestión de documentación y cumplimiento legal</p>
-                  <p class="text-gray-300">Te ayudo a cumplir con todas las normativas vigentes y mantener tu documentación al día para evitar multas y sanciones.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- CTA Button -->
-          <div class="space-y-4">
-            <a href="#contacto" class="inline-block w-full sm:w-auto safety-button px-8 py-4 rounded-lg font-semibold text-lg text-center">
-              Solicitar Consulta Gratuita
+          <div class="flex flex-wrap justify-center gap-4">
+            <a href="#areas" class="btn btn-primary btn-lg">
+              Explorar Servicios
             </a>
-            <p class="text-sm text-gray-400">
-              Respondemos en menos de 24 horas. Sin compromiso.
-            </p>
-          </div>
-        </div>
-
-        <!-- Desktop image -->
-        <div class="hidden lg:flex lg:absolute lg:right-0 lg:top-1/2 lg:transform lg:-translate-y-1/2 lg:w-2/5 order-1 lg:order-2 items-center justify-center lg:pr-8">
-          <div class="image-container relative">
-            <img
-              src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=800&q=80"
-              alt="Especialista en Prevención de Riesgos"
-              class="w-full h-auto max-h-[80vh] object-cover rounded-2xl shadow-2xl main-image"
-              id="initialImageDesktop"
-            />
+            <a href="pages/contacto.html" class="btn btn-secondary btn-lg">
+              Contactar
+            </a>
           </div>
         </div>
       </div>
-    </div>
+    </section>
 
-    <!-- Services Section -->
-    <div class="container mx-auto px-4 py-16 relative z-20" id="servicios">
-      <div class="text-center mb-12">
-        <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Servicios Especializados</h2>
-        <p class="text-xl text-gray-300">Soluciones completas para la seguridad de tu empresa</p>
+    <!-- Area Selector Section -->
+    <section id="areas" class="section py-16 bg-opacity-50" style="background: var(--color-bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">¿Qué necesitás?</h2>
+          <p class="section-subtitle">Seleccioná el área que mejor se adapte a tu situación</p>
+        </div>
+
+        <!-- Area Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+
+          <!-- Industria y Comercio -->
+          <a href="pages/industria.html" class="card area-card group" data-area="industria">
+            <div class="icon text-industria group-hover:scale-110 transition-transform">
+              <svg class="w-16 h-16 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+              </svg>
+            </div>
+            <h3 class="font-semibold text-lg">Industria y Comercio</h3>
+            <p>Prevención de riesgos laborales para empresas</p>
+            <span class="badge badge-industria mt-3">Empresas</span>
+          </a>
+
+          <!-- Habilitación Bomberos -->
+          <a href="pages/bomberos.html" class="card area-card group" data-area="bomberos">
+            <div class="icon text-bomberos group-hover:scale-110 transition-transform">
+              <svg class="w-16 h-16 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.879 16.121A3 3 0 1012.015 11L11 14H9c0 .768.293 1.536.879 2.121z"/>
+              </svg>
+            </div>
+            <h3 class="font-semibold text-lg">Habilitación Bomberos</h3>
+            <p>Asesoramiento para habilitación de locales</p>
+            <span class="badge badge-bomberos mt-3">Normativa</span>
+          </a>
+
+          <!-- Desfibriladores DEA -->
+          <a href="pages/dea.html" class="card area-card group" data-area="dea">
+            <div class="icon text-dea group-hover:scale-110 transition-transform">
+              <svg class="w-16 h-16 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+              </svg>
+            </div>
+            <h3 class="font-semibold text-lg">Desfibriladores DEA</h3>
+            <p>Seguimiento y mantenimiento de equipos</p>
+            <span class="badge badge-dea mt-3">Equipamiento</span>
+          </a>
+
+          <!-- Seguridad Doméstica -->
+          <a href="pages/domestica.html" class="card area-card group" data-area="domestica">
+            <div class="icon text-domestica group-hover:scale-110 transition-transform">
+              <svg class="w-16 h-16 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+              </svg>
+            </div>
+            <h3 class="font-semibold text-lg">Seguridad Doméstica</h3>
+            <p>Prevención de accidentes en el hogar</p>
+            <span class="badge badge-domestica mt-3">Hogares</span>
+          </a>
+
+          <!-- Retención Infantil -->
+          <a href="pages/retencion-infantil.html" class="card area-card group" data-area="infantil">
+            <div class="icon text-infantil group-hover:scale-110 transition-transform">
+              <svg class="w-16 h-16 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/>
+              </svg>
+            </div>
+            <h3 class="font-semibold text-lg">Retención Infantil</h3>
+            <p>Sistemas de seguridad para niños en vehículos</p>
+            <span class="badge badge-infantil mt-3">Familias</span>
+          </a>
+
+          <!-- Emergencias - Destacado -->
+          <a href="pages/emergencias.html" class="card area-card group border-2 border-emergencias/30" data-area="emergencias">
+            <div class="icon text-emergencias group-hover:scale-110 transition-transform">
+              <svg class="w-16 h-16 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+              </svg>
+            </div>
+            <h3 class="font-semibold text-lg">Guía de Emergencias</h3>
+            <p>Asistente interactivo para situaciones críticas</p>
+            <span class="badge badge-emergencias mt-3">Urgente</span>
+          </a>
+
+        </div>
       </div>
+    </section>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        <!-- Card 1 -->
-        <div class="glass-effect p-8 rounded-xl icon-card">
-          <div class="service-icon">
-            <span>🔍</span>
-          </div>
-          <div class="text-center">
-            <h3 class="text-white font-semibold text-xl mb-4">Auditorías de Seguridad</h3>
-            <p class="text-gray-300">Inspecciones exhaustivas de tus instalaciones para identificar riesgos ocultos. Entregamos informes detallados con recomendaciones priorizadas y planes de acción claros.</p>
-          </div>
-        </div>
+    <!-- Secondary Access Section -->
+    <section class="section py-16">
+      <div class="container">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
 
-        <!-- Card 2 -->
-        <div class="glass-effect p-8 rounded-xl icon-card">
-          <div class="service-icon" style="animation-delay: 0.5s;">
-            <span>📋</span>
-          </div>
-          <div class="text-center">
-            <h3 class="text-white font-semibold text-xl mb-4">Planes de Emergencia</h3>
-            <p class="text-gray-300">Diseño e implementación de protocolos de emergencia, evacuación y primeros auxilios. Incluye simulacros y entrenamiento para tu personal.</p>
-          </div>
-        </div>
+          <!-- Descargas -->
+          <a href="pages/descargas.html" class="glass-card p-6 text-center hover:border-green-500/50 transition-colors">
+            <svg class="w-10 h-10 mx-auto mb-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+            </svg>
+            <h3 class="font-semibold mb-2">Material Educativo</h3>
+            <p class="text-sm text-gray-400">Checklists, infografías y guías descargables</p>
+          </a>
 
-        <!-- Card 3 -->
-        <div class="glass-effect p-8 rounded-xl icon-card">
-          <div class="service-icon" style="animation-delay: 1s;">
-            <span>🎓</span>
-          </div>
-          <div class="text-center">
-            <h3 class="text-white font-semibold text-xl mb-4">Capacitaciones</h3>
-            <p class="text-gray-300">Cursos prácticos en seguridad laboral, manejo de sustancias peligrosas, trabajo en altura, espacios confinados y más. Certificación incluida.</p>
-          </div>
-        </div>
+          <!-- Tienda -->
+          <a href="pages/tienda.html" class="glass-card p-6 text-center hover:border-green-500/50 transition-colors">
+            <svg class="w-10 h-10 mx-auto mb-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+            </svg>
+            <h3 class="font-semibold mb-2">Tienda</h3>
+            <p class="text-sm text-gray-400">Productos y merchandising de prevención</p>
+          </a>
 
-        <!-- Card 4 -->
-        <div class="glass-effect p-8 rounded-xl icon-card">
-          <div class="service-icon" style="animation-delay: 1.5s;">
-            <span>📊</span>
-          </div>
-          <div class="text-center">
-            <h3 class="text-white font-semibold text-xl mb-4">Gestión de SST</h3>
-            <p class="text-gray-300">Implementación de sistemas de gestión de Seguridad y Salud en el Trabajo. Cumplimiento de ISO 45001 y normativas locales.</p>
-          </div>
-        </div>
+          <!-- Contacto -->
+          <a href="pages/contacto.html" class="glass-card p-6 text-center hover:border-green-500/50 transition-colors">
+            <svg class="w-10 h-10 mx-auto mb-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+            </svg>
+            <h3 class="font-semibold mb-2">Contacto</h3>
+            <p class="text-sm text-gray-400">Consultá sin compromiso</p>
+          </a>
 
-        <!-- Card 5 -->
-        <div class="glass-effect p-8 rounded-xl icon-card">
-          <div class="service-icon" style="animation-delay: 2s;">
-            <span>🏭</span>
-          </div>
-          <div class="text-center">
-            <h3 class="text-white font-semibold text-xl mb-4">Higiene Industrial</h3>
-            <p class="text-gray-300">Medición y control de agentes físicos, químicos y biológicos. Evaluación de ruido, iluminación, ventilación y ergonomía en el puesto de trabajo.</p>
-          </div>
-        </div>
-
-        <!-- Card 6 -->
-        <div class="glass-effect p-8 rounded-xl icon-card">
-          <div class="service-icon" style="animation-delay: 2.5s;">
-            <span>⚖️</span>
-          </div>
-          <div class="text-center">
-            <h3 class="text-white font-semibold text-xl mb-4">Asesoría Legal</h3>
-            <p class="text-gray-300">Acompañamiento en inspecciones laborales, gestión de accidentes de trabajo y representación ante organismos de control.</p>
-          </div>
         </div>
       </div>
-    </div>
+    </section>
 
     <!-- Trust Section -->
-    <div class="container mx-auto px-4 py-16 relative z-20">
-      <div class="glass-effect rounded-2xl p-8 md:p-12">
-        <div class="text-center mb-12">
-          <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">¿Por qué elegirme?</h2>
-          <p class="text-xl text-gray-300">Compromiso, experiencia y resultados comprobados</p>
+    <section class="section py-16" style="background: var(--color-bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">¿Por qué elegir nicoareche?</h2>
+          <p class="section-subtitle">Compromiso profesional con tu seguridad</p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          <div class="trust-badge p-6 rounded-xl text-center">
-            <span class="text-4xl mb-4 block">🏆</span>
-            <h4 class="text-white font-semibold mb-2">Certificado</h4>
-            <p class="text-gray-400 text-sm">Profesional habilitado con certificaciones internacionales</p>
+        <div class="trust-grid max-w-4xl mx-auto">
+          <div class="trust-badge">
+            <div class="icon">🏆</div>
+            <h4>Certificado</h4>
+            <p>Profesional habilitado con formación especializada</p>
           </div>
-          <div class="trust-badge p-6 rounded-xl text-center">
-            <span class="text-4xl mb-4 block">⏰</span>
-            <h4 class="text-white font-semibold mb-2">Disponibilidad</h4>
-            <p class="text-gray-400 text-sm">Atención personalizada y respuesta rápida ante emergencias</p>
+          <div class="trust-badge">
+            <div class="icon">⏰</div>
+            <h4>Disponibilidad</h4>
+            <p>Atención personalizada y respuesta rápida</p>
           </div>
-          <div class="trust-badge p-6 rounded-xl text-center">
-            <span class="text-4xl mb-4 block">💼</span>
-            <h4 class="text-white font-semibold mb-2">Experiencia</h4>
-            <p class="text-gray-400 text-sm">+10 años trabajando con empresas de todos los sectores</p>
+          <div class="trust-badge">
+            <div class="icon">💼</div>
+            <h4>Experiencia</h4>
+            <p>Años trabajando con empresas y familias</p>
           </div>
-          <div class="trust-badge p-6 rounded-xl text-center">
-            <span class="text-4xl mb-4 block">📈</span>
-            <h4 class="text-white font-semibold mb-2">Resultados</h4>
-            <p class="text-gray-400 text-sm">Reducción comprobada de incidentes y mejora del clima laboral</p>
+          <div class="trust-badge">
+            <div class="icon">📈</div>
+            <h4>Resultados</h4>
+            <p>Reducción comprobada de incidentes</p>
           </div>
         </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="/" class="nav-logo mb-4 inline-block">
+            <span class="text-xl font-bold">nicoareche</span>
+          </a>
+          <p>Especialista en prevención de riesgos laborales y seguridad integral. Uruguay.</p>
+        </div>
+
+        <!-- Services -->
+        <div>
+          <h4>Servicios</h4>
+          <ul class="footer-links">
+            <li><a href="pages/industria.html">Industria y Comercio</a></li>
+            <li><a href="pages/bomberos.html">Habilitación Bomberos</a></li>
+            <li><a href="pages/dea.html">Desfibriladores DEA</a></li>
+            <li><a href="pages/domestica.html">Seguridad Doméstica</a></li>
+            <li><a href="pages/retencion-infantil.html">Retención Infantil</a></li>
+          </ul>
+        </div>
+
+        <!-- Resources -->
+        <div>
+          <h4>Recursos</h4>
+          <ul class="footer-links">
+            <li><a href="pages/emergencias.html">Guía de Emergencias</a></li>
+            <li><a href="pages/descargas.html">Material Educativo</a></li>
+            <li><a href="pages/tienda.html">Tienda</a></li>
+            <li><a href="pages/sobre-mi.html">Sobre Mí</a></li>
+            <li><a href="pages/contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+
+        <!-- Legal -->
+        <div>
+          <h4>Legal</h4>
+          <ul class="footer-links">
+            <li><a href="legal/privacidad.html">Política de Privacidad</a></li>
+            <li><a href="legal/cookies.html">Política de Cookies</a></li>
+            <li><a href="legal/aviso-legal.html">Aviso Legal</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 nicoareche - Prevención de Riesgos</p>
+        <p>Profesional matriculado | Todos los derechos reservados</p>
       </div>
     </div>
+  </footer>
 
-    <!-- Contact Section -->
-    <div class="container mx-auto px-4 py-16 relative z-20" id="contacto">
-      <div class="max-w-2xl mx-auto text-center">
-        <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">¿Listo para proteger tu empresa?</h2>
-        <p class="text-xl text-gray-300 mb-8">Contactame hoy y recibí una evaluación inicial sin costo</p>
-
-        <div class="glass-effect p-8 rounded-2xl">
-          <div class="space-y-6">
-            <div class="flex items-center justify-center space-x-4 text-white">
-              <span class="text-3xl">📧</span>
-              <span class="text-lg">contacto@prevencionista.com</span>
-            </div>
-            <div class="flex items-center justify-center space-x-4 text-white">
-              <span class="text-3xl">📱</span>
-              <span class="text-lg">+54 9 11 XXXX-XXXX</span>
-            </div>
-            <div class="flex items-center justify-center space-x-4 text-white">
-              <span class="text-3xl">📍</span>
-              <span class="text-lg">Buenos Aires, Argentina</span>
-            </div>
-          </div>
-
-          <div class="mt-8">
-            <a href="https://wa.me/5491112345678" target="_blank" class="inline-block w-full sm:w-auto safety-button px-8 py-4 rounded-lg font-semibold text-lg">
-              💬 Escribime por WhatsApp
-            </a>
-          </div>
-        </div>
-
-        <p class="text-gray-400 text-sm mt-8">
-          Atiendo empresas en todo el país. Consultas sin compromiso.
-        </p>
-      </div>
-    </div>
-
-    <!-- Footer -->
-    <footer class="container mx-auto px-4 py-8 relative z-20 border-t border-white/10">
-      <div class="text-center text-gray-400 text-sm">
-        <p>&copy; 2025 - Especialista en Prevención de Riesgos Laborales</p>
-        <p class="mt-2">Profesional matriculado | Todos los derechos reservados</p>
-      </div>
-    </footer>
-  </div>
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/navigation.js"></script>
 </body>
 </html>

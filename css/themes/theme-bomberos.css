@@ -1,0 +1,35 @@
+/* ========================================
+   THEME: BOMBEROS
+   Institutional red palette for fire safety sections
+   ======================================== */
+
+body[data-theme="bomberos"] {
+  --color-accent: #b91c1c;
+  --color-accent-hover: #991b1b;
+  --color-accent-light: #dc2626;
+  --color-accent-rgb: 185, 28, 28;
+}
+
+/* Section-specific styles */
+body[data-theme="bomberos"] .hero-section {
+  background: linear-gradient(135deg,
+    rgba(185, 28, 28, 0.1) 0%,
+    rgba(153, 27, 27, 0.05) 100%
+  );
+}
+
+body[data-theme="bomberos"] .service-card .icon-wrapper {
+  background: linear-gradient(135deg,
+    rgba(185, 28, 28, 0.2) 0%,
+    rgba(220, 38, 38, 0.2) 100%
+  );
+  border-color: rgba(185, 28, 28, 0.3);
+}
+
+/* Fire-specific warning boxes */
+body[data-theme="bomberos"] .warning-box {
+  background: rgba(185, 28, 28, 0.1);
+  border: 1px solid rgba(185, 28, 28, 0.3);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+}

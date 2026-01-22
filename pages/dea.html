@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Servicio de seguimiento y mantenimiento de desfibriladores externos automáticos (DEA) en Uruguay. Control de vencimientos y gestión de insumos.">
+
+  <title>Desfibriladores DEA | nicoareche - Prevención de Riesgos</title>
+
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/themes/theme-dea.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: { colors: { 'accent': '#ca8a04' } } }
+    }
+  </script>
+</head>
+<body data-theme="dea" class="min-h-screen flex flex-col">
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- Header -->
+  <header class="nav-header">
+    <div class="container">
+      <nav class="nav-container">
+        <a href="../index.html" class="nav-logo">
+          <span class="text-xl font-bold">nicoareche</span>
+        </a>
+        <div class="nav-menu">
+          <div class="nav-dropdown">
+            <button class="nav-link">Servicios <svg class="w-4 h-4 ml-1 inline-block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></button>
+            <div class="nav-dropdown-content">
+              <a href="industria.html">Industria y Comercio</a>
+              <a href="bomberos.html">Habilitación Bomberos</a>
+              <a href="dea.html">Desfibriladores DEA</a>
+              <a href="domestica.html">Seguridad Doméstica</a>
+              <a href="retencion-infantil.html">Retención Infantil</a>
+            </div>
+          </div>
+          <a href="emergencias.html" class="nav-link nav-link-alert">Emergencias</a>
+          <a href="descargas.html" class="nav-link">Descargas</a>
+          <a href="sobre-mi.html" class="nav-link">Sobre Mí</a>
+          <a href="contacto.html" class="btn btn-primary btn-sm">Contacto</a>
+          <button id="darkModeToggle" class="nav-link p-2" aria-label="Cambiar tema">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+          </button>
+        </div>
+        <button id="mobileMenuToggle" class="nav-mobile-toggle" aria-label="Abrir menú">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </nav>
+    </div>
+    <nav id="mobileMenu" class="nav-mobile">
+      <a href="industria.html">Industria y Comercio</a>
+      <a href="bomberos.html">Habilitación Bomberos</a>
+      <a href="dea.html">Desfibriladores DEA</a>
+      <a href="domestica.html">Seguridad Doméstica</a>
+      <a href="retencion-infantil.html">Retención Infantil</a>
+      <div class="mt-4 pt-4 border-t border-white/10">
+        <a href="emergencias.html" class="text-red-400">Emergencias</a>
+        <a href="sobre-mi.html">Sobre Mí</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main-content flex-1">
+
+    <!-- Hero Section -->
+    <section class="hero-section py-16 md:py-24">
+      <div class="container">
+        <div class="max-w-3xl">
+          <span class="badge badge-dea mb-4">Desfibriladores DEA</span>
+          <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-6">
+            Seguimiento y Mantenimiento de Desfibriladores
+          </h1>
+          <p class="text-lg text-gray-400 mb-8">
+            Servicio de gestión integral para mantener tu DEA siempre operativo. Control de vencimientos, renovación de insumos y coordinación con proveedores.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a href="contacto.html" class="btn btn-primary">Contratar Servicio</a>
+            <a href="#servicio" class="btn btn-secondary">Más Información</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why DEA Section -->
+    <section class="section py-16" style="background: var(--color-bg-secondary);">
+      <div class="container">
+        <div class="max-w-3xl mx-auto">
+          <h2 class="text-2xl font-bold mb-6">¿Por qué es importante el mantenimiento del DEA?</h2>
+          <div class="glass-card p-8 space-y-4 text-gray-300">
+            <p>
+              Un desfibrilador externo automático (DEA) puede salvar vidas en caso de paro cardíaco, pero solo si está en condiciones de funcionar correctamente cuando se lo necesita.
+            </p>
+            <p>
+              Los componentes del DEA tienen fechas de vencimiento:
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6">
+              <div class="bg-white/5 p-4 rounded-lg">
+                <div class="flex items-center gap-3 mb-2">
+                  <svg class="w-6 h-6 text-yellow-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                  </svg>
+                  <span class="font-semibold">Batería</span>
+                </div>
+                <p class="text-sm text-gray-400">Duración típica: 2-5 años según modelo y uso</p>
+              </div>
+              <div class="bg-white/5 p-4 rounded-lg">
+                <div class="flex items-center gap-3 mb-2">
+                  <svg class="w-6 h-6 text-yellow-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                  </svg>
+                  <span class="font-semibold">Parches (electrodos)</span>
+                </div>
+                <p class="text-sm text-gray-400">Duración típica: 18-24 meses</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Section -->
+    <section id="servicio" class="section py-16">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">El Servicio</h2>
+          <p class="section-subtitle">Qué incluye el seguimiento de tu DEA</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+
+          <div class="card service-card">
+            <div class="icon-wrapper" style="background: linear-gradient(135deg, rgba(202, 138, 4, 0.2), rgba(234, 179, 8, 0.2)); border-color: rgba(202, 138, 4, 0.3);">
+              <svg class="w-8 h-8 text-yellow-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+              </svg>
+            </div>
+            <h3>Control de Vencimientos</h3>
+            <p>Registro y seguimiento de las fechas de vencimiento de batería y parches. Te aviso con anticipación cuando se acercan.</p>
+          </div>
+
+          <div class="card service-card">
+            <div class="icon-wrapper" style="background: linear-gradient(135deg, rgba(202, 138, 4, 0.2), rgba(234, 179, 8, 0.2)); border-color: rgba(202, 138, 4, 0.3);">
+              <svg class="w-8 h-8 text-yellow-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+              </svg>
+            </div>
+            <h3>Renovación de Insumos</h3>
+            <p>Coordino con el proveedor la adquisición y reemplazo de baterías y parches antes de que venzan.</p>
+          </div>
+
+          <div class="card service-card">
+            <div class="icon-wrapper" style="background: linear-gradient(135deg, rgba(202, 138, 4, 0.2), rgba(234, 179, 8, 0.2)); border-color: rgba(202, 138, 4, 0.3);">
+              <svg class="w-8 h-8 text-yellow-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/>
+              </svg>
+            </div>
+            <h3>Verificaciones Periódicas</h3>
+            <p>Chequeo visual y funcional del equipo para asegurar que esté siempre listo para usar.</p>
+          </div>
+
+          <div class="card service-card">
+            <div class="icon-wrapper" style="background: linear-gradient(135deg, rgba(202, 138, 4, 0.2), rgba(234, 179, 8, 0.2)); border-color: rgba(202, 138, 4, 0.3);">
+              <svg class="w-8 h-8 text-yellow-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+              </svg>
+            </div>
+            <h3>Documentación</h3>
+            <p>Registro de todas las actividades de mantenimiento y reemplazos para tu archivo y auditorías.</p>
+          </div>
+
+          <div class="card service-card">
+            <div class="icon-wrapper" style="background: linear-gradient(135deg, rgba(202, 138, 4, 0.2), rgba(234, 179, 8, 0.2)); border-color: rgba(202, 138, 4, 0.3);">
+              <svg class="w-8 h-8 text-yellow-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+              </svg>
+            </div>
+            <h3>Capacitación Básica</h3>
+            <p>Orientación sobre el uso correcto del DEA para el personal designado de tu organización.</p>
+          </div>
+
+          <div class="card service-card">
+            <div class="icon-wrapper" style="background: linear-gradient(135deg, rgba(202, 138, 4, 0.2), rgba(234, 179, 8, 0.2)); border-color: rgba(202, 138, 4, 0.3);">
+              <svg class="w-8 h-8 text-yellow-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/>
+              </svg>
+            </div>
+            <h3>Soporte Continuo</h3>
+            <p>Estoy disponible para consultas y coordinación con el importador/distribuidor del equipo.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Who needs it Section -->
+    <section class="section py-16" style="background: var(--color-bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">¿Quién necesita este servicio?</h2>
+          <p class="section-subtitle">Organizaciones con DEA instalado</p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
+          <div class="glass-card p-4 text-center">
+            <div class="text-3xl mb-2">🏢</div>
+            <p class="font-medium text-sm">Empresas</p>
+          </div>
+          <div class="glass-card p-4 text-center">
+            <div class="text-3xl mb-2">🏫</div>
+            <p class="font-medium text-sm">Centros Educativos</p>
+          </div>
+          <div class="glass-card p-4 text-center">
+            <div class="text-3xl mb-2">🏋️</div>
+            <p class="font-medium text-sm">Gimnasios</p>
+          </div>
+          <div class="glass-card p-4 text-center">
+            <div class="text-3xl mb-2">🏨</div>
+            <p class="font-medium text-sm">Hoteles</p>
+          </div>
+          <div class="glass-card p-4 text-center">
+            <div class="text-3xl mb-2">🏬</div>
+            <p class="font-medium text-sm">Centros Comerciales</p>
+          </div>
+          <div class="glass-card p-4 text-center">
+            <div class="text-3xl mb-2">🏛️</div>
+            <p class="font-medium text-sm">Instituciones</p>
+          </div>
+          <div class="glass-card p-4 text-center">
+            <div class="text-3xl mb-2">🏠</div>
+            <p class="font-medium text-sm">Edificios</p>
+          </div>
+          <div class="glass-card p-4 text-center">
+            <div class="text-3xl mb-2">⚽</div>
+            <p class="font-medium text-sm">Clubes Deportivos</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Disclaimer -->
+    <section class="section py-8">
+      <div class="container">
+        <div class="max-w-3xl mx-auto">
+          <div class="disclaimer disclaimer-info">
+            <strong>Nota sobre el servicio</strong>
+            <p>
+              Este servicio consiste en gestión y seguimiento. La adquisición de baterías, parches y otros insumos se realiza directamente con el importador/distribuidor del equipo DEA. El profesional actúa como intermediario técnico para facilitar el proceso.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section py-16">
+      <div class="container">
+        <div class="max-w-2xl mx-auto text-center">
+          <h2 class="text-2xl md:text-3xl font-bold mb-4">¿Tenés un DEA sin seguimiento?</h2>
+          <p class="text-gray-400 mb-8">
+            No dejes que tu desfibrilador quede inoperativo por falta de mantenimiento. Contactame para comenzar el servicio de seguimiento.
+          </p>
+          <a href="contacto.html" class="btn btn-primary btn-lg">
+            Contratar Servicio
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="nav-logo mb-4 inline-block"><span class="text-xl font-bold">nicoareche</span></a>
+          <p>Especialista en prevención de riesgos laborales y seguridad integral. Uruguay.</p>
+        </div>
+        <div>
+          <h4>Servicios</h4>
+          <ul class="footer-links">
+            <li><a href="industria.html">Industria y Comercio</a></li>
+            <li><a href="bomberos.html">Habilitación Bomberos</a></li>
+            <li><a href="dea.html">Desfibriladores DEA</a></li>
+            <li><a href="domestica.html">Seguridad Doméstica</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Recursos</h4>
+          <ul class="footer-links">
+            <li><a href="emergencias.html">Guía de Emergencias</a></li>
+            <li><a href="descargas.html">Material Educativo</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul class="footer-links">
+            <li><a href="../legal/privacidad.html">Privacidad</a></li>
+            <li><a href="../legal/cookies.html">Cookies</a></li>
+            <li><a href="../legal/aviso-legal.html">Aviso Legal</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 nicoareche - Prevención de Riesgos</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/navigation.js"></script>
+</body>
+</html>

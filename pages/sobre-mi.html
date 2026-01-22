@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conocé a nicoareche - Especialista en prevención de riesgos laborales y seguridad integral en Uruguay. Misión, visión y valores.">
+
+  <title>Sobre Mí | nicoareche - Prevención de Riesgos</title>
+
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'industria': '#6b7280',
+            'bomberos': '#b91c1c',
+            'dea': '#ca8a04',
+            'domestica': '#0d9488',
+            'infantil': '#0ea5e9',
+            'emergencias': '#ef4444',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="min-h-screen flex flex-col">
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- Header -->
+  <header class="nav-header">
+    <div class="container">
+      <nav class="nav-container">
+        <a href="../index.html" class="nav-logo">
+          <span class="text-xl font-bold">nicoareche</span>
+        </a>
+
+        <div class="nav-menu">
+          <div class="nav-dropdown">
+            <button class="nav-link" aria-expanded="false" aria-haspopup="true">
+              Servicios
+              <svg class="w-4 h-4 ml-1 inline-block" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div class="nav-dropdown-content">
+              <a href="industria.html">Industria y Comercio</a>
+              <a href="bomberos.html">Habilitación Bomberos</a>
+              <a href="dea.html">Desfibriladores DEA</a>
+              <a href="domestica.html">Seguridad Doméstica</a>
+              <a href="retencion-infantil.html">Retención Infantil</a>
+            </div>
+          </div>
+          <a href="emergencias.html" class="nav-link nav-link-alert">Emergencias</a>
+          <a href="descargas.html" class="nav-link">Descargas</a>
+          <a href="tienda.html" class="nav-link">Tienda</a>
+          <a href="sobre-mi.html" class="nav-link">Sobre Mí</a>
+          <a href="contacto.html" class="btn btn-primary btn-sm">Contacto</a>
+          <button id="darkModeToggle" class="nav-link p-2" aria-label="Cambiar tema">
+            <svg class="w-5 h-5 icon-sun" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+            </svg>
+          </button>
+        </div>
+
+        <button id="mobileMenuToggle" class="nav-mobile-toggle" aria-label="Abrir menú">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </nav>
+    </div>
+
+    <nav id="mobileMenu" class="nav-mobile">
+      <div class="space-y-1">
+        <p class="px-4 py-2 text-sm font-semibold text-gray-400 uppercase">Servicios</p>
+        <a href="industria.html">Industria y Comercio</a>
+        <a href="bomberos.html">Habilitación Bomberos</a>
+        <a href="dea.html">Desfibriladores DEA</a>
+        <a href="domestica.html">Seguridad Doméstica</a>
+        <a href="retencion-infantil.html">Retención Infantil</a>
+      </div>
+      <div class="mt-4 pt-4 border-t border-white/10">
+        <a href="emergencias.html" class="text-red-400">Emergencias</a>
+        <a href="descargas.html">Descargas</a>
+        <a href="tienda.html">Tienda</a>
+        <a href="sobre-mi.html">Sobre Mí</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main-content flex-1">
+
+    <!-- Hero -->
+    <section class="section py-12 md:py-16">
+      <div class="container">
+        <div class="max-w-3xl mx-auto text-center">
+          <span class="badge badge-accent mb-4">Sobre Mí</span>
+          <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">
+            Prevención con propósito
+          </h1>
+          <p class="text-lg text-gray-400">
+            Profesional dedicado a proteger personas, empresas y familias a través de la prevención de riesgos y la educación en seguridad.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section py-12" style="background: var(--color-bg-secondary);">
+      <div class="container">
+        <div class="max-w-4xl mx-auto">
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+
+            <!-- Photo placeholder -->
+            <div class="lg:col-span-1">
+              <div class="glass-card p-4 aspect-square flex items-center justify-center">
+                <div class="text-center">
+                  <div class="w-32 h-32 mx-auto mb-4 rounded-full bg-green-500/10 flex items-center justify-center">
+                    <svg class="w-16 h-16 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
+                    </svg>
+                  </div>
+                  <p class="text-sm text-gray-500">Foto próximamente</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bio -->
+            <div class="lg:col-span-2 space-y-6">
+              <div class="glass-card p-8">
+                <h2 class="text-2xl font-bold mb-4">Mi historia</h2>
+                <div class="space-y-4 text-gray-300">
+                  <p>
+                    Soy especialista en prevención de riesgos laborales con años de experiencia asesorando empresas de diversos sectores en Uruguay. Mi formación técnica y mi compromiso con la seguridad me han llevado a desarrollar un enfoque integral que combina el cumplimiento normativo con la educación preventiva.
+                  </p>
+                  <p>
+                    Creo firmemente que la prevención no debe limitarse al ámbito laboral. Por eso, extiendo mi trabajo a la seguridad doméstica, ayudando a familias a identificar y mitigar riesgos en sus hogares, especialmente cuando hay niños, adultos mayores o mascotas.
+                  </p>
+                  <p>
+                    Mi objetivo es simple: que cada persona tenga el conocimiento necesario para protegerse a sí misma y a quienes la rodean.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission, Vision, Values -->
+    <section class="section py-16">
+      <div class="container">
+        <div class="max-w-5xl mx-auto">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            <!-- Mission -->
+            <div class="glass-card p-8">
+              <div class="w-14 h-14 rounded-full bg-green-500/10 flex items-center justify-center mb-6">
+                <svg class="w-7 h-7 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold mb-4">Misión</h3>
+              <p class="text-gray-400">
+                Brindar servicios y contenidos de prevención que contribuyan a reducir riesgos, proteger a las personas y promover una cultura de seguridad basada en el conocimiento, la anticipación y la responsabilidad.
+              </p>
+            </div>
+
+            <!-- Vision -->
+            <div class="glass-card p-8">
+              <div class="w-14 h-14 rounded-full bg-blue-500/10 flex items-center justify-center mb-6">
+                <svg class="w-7 h-7 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold mb-4">Visión</h3>
+              <p class="text-gray-400">
+                Consolidar un sistema de prevención reconocido por su enfoque integral, su claridad comunicacional y su compromiso con la mejora continua, con proyección nacional y regional.
+              </p>
+            </div>
+
+            <!-- Values -->
+            <div class="glass-card p-8">
+              <div class="w-14 h-14 rounded-full bg-purple-500/10 flex items-center justify-center mb-6">
+                <svg class="w-7 h-7 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold mb-4">Valores</h3>
+              <ul class="text-gray-400 space-y-2">
+                <li class="flex items-center gap-2">
+                  <span class="text-green-500">•</span> Responsabilidad profesional
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="text-green-500">•</span> Prevención antes que corrección
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="text-green-500">•</span> Mejora continua
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="text-green-500">•</span> Claridad y honestidad
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="text-green-500">•</span> Rigor técnico con cercanía
+                </li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="section py-16" style="background: var(--color-bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Áreas de especialización</h2>
+          <p class="section-subtitle">Servicios profesionales para distintos contextos</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+
+          <div class="glass-card p-6">
+            <div class="w-12 h-12 rounded-lg bg-industria/20 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-industria" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+              </svg>
+            </div>
+            <h3 class="font-semibold mb-2">Prevención Laboral</h3>
+            <p class="text-sm text-gray-400">Industria, comercio y construcción</p>
+          </div>
+
+          <div class="glass-card p-6">
+            <div class="w-12 h-12 rounded-lg bg-bomberos/20 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-bomberos" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/>
+              </svg>
+            </div>
+            <h3 class="font-semibold mb-2">Seguridad contra Incendios</h3>
+            <p class="text-sm text-gray-400">Habilitaciones y normativa</p>
+          </div>
+
+          <div class="glass-card p-6">
+            <div class="w-12 h-12 rounded-lg bg-dea/20 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-dea" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+              </svg>
+            </div>
+            <h3 class="font-semibold mb-2">Equipamiento de Emergencia</h3>
+            <p class="text-sm text-gray-400">Desfibriladores y primeros auxilios</p>
+          </div>
+
+          <div class="glass-card p-6">
+            <div class="w-12 h-12 rounded-lg bg-domestica/20 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-domestica" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+              </svg>
+            </div>
+            <h3 class="font-semibold mb-2">Seguridad Doméstica</h3>
+            <p class="text-sm text-gray-400">Hogares y familias</p>
+          </div>
+
+          <div class="glass-card p-6">
+            <div class="w-12 h-12 rounded-lg bg-infantil/20 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-infantil" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/>
+              </svg>
+            </div>
+            <h3 class="font-semibold mb-2">Seguridad Infantil</h3>
+            <p class="text-sm text-gray-400">Sistemas de retención vehicular</p>
+          </div>
+
+          <div class="glass-card p-6">
+            <div class="w-12 h-12 rounded-lg bg-green-500/20 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+              </svg>
+            </div>
+            <h3 class="font-semibold mb-2">Educación Preventiva</h3>
+            <p class="text-sm text-gray-400">Contenidos y capacitaciones</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section py-16">
+      <div class="container">
+        <div class="max-w-2xl mx-auto text-center">
+          <h2 class="text-2xl md:text-3xl font-bold mb-4">¿Querés saber más?</h2>
+          <p class="text-gray-400 mb-8">
+            Contactame para una consulta sin compromiso. Juntos podemos hacer que tu empresa o tu hogar sean más seguros.
+          </p>
+          <a href="contacto.html" class="btn btn-primary btn-lg">
+            Contactar
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="nav-logo mb-4 inline-block">
+            <span class="text-xl font-bold">nicoareche</span>
+          </a>
+          <p>Especialista en prevención de riesgos laborales y seguridad integral. Uruguay.</p>
+        </div>
+        <div>
+          <h4>Servicios</h4>
+          <ul class="footer-links">
+            <li><a href="industria.html">Industria y Comercio</a></li>
+            <li><a href="bomberos.html">Habilitación Bomberos</a></li>
+            <li><a href="dea.html">Desfibriladores DEA</a></li>
+            <li><a href="domestica.html">Seguridad Doméstica</a></li>
+            <li><a href="retencion-infantil.html">Retención Infantil</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Recursos</h4>
+          <ul class="footer-links">
+            <li><a href="emergencias.html">Guía de Emergencias</a></li>
+            <li><a href="descargas.html">Material Educativo</a></li>
+            <li><a href="tienda.html">Tienda</a></li>
+            <li><a href="sobre-mi.html">Sobre Mí</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul class="footer-links">
+            <li><a href="../legal/privacidad.html">Política de Privacidad</a></li>
+            <li><a href="../legal/cookies.html">Política de Cookies</a></li>
+            <li><a href="../legal/aviso-legal.html">Aviso Legal</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 nicoareche - Prevención de Riesgos</p>
+        <p>Profesional matriculado | Todos los derechos reservados</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/navigation.js"></script>
+</body>
+</html>

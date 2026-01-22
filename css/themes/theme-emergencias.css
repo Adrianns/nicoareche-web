@@ -1,0 +1,589 @@
+/* ========================================
+   THEME: EMERGENCIAS
+   High contrast red alert palette
+   SPECIAL: This theme overrides many base styles for maximum clarity
+   ======================================== */
+
+body[data-theme="emergencias"] {
+  --color-bg-primary: #1c1917;
+  --color-bg-secondary: #292524;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #d6d3d1;
+
+  --color-accent: #ef4444;
+  --color-accent-hover: #dc2626;
+  --color-accent-light: #f87171;
+  --color-accent-rgb: 239, 68, 68;
+
+  --glass-bg: rgba(41, 37, 36, 0.9);
+  --glass-border: rgba(239, 68, 68, 0.3);
+}
+
+/* Override animations - minimal movement in emergency context */
+body[data-theme="emergencias"] * {
+  animation: none !important;
+}
+
+/* Emergency header with alert strip */
+body[data-theme="emergencias"] .nav-header {
+  background: var(--color-bg-secondary);
+  border-bottom: 3px solid var(--color-accent);
+}
+
+/* Main emergency container */
+body[data-theme="emergencias"] .emergency-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: var(--spacing-xl);
+}
+
+/* Disclaimer - MUST be prominent */
+body[data-theme="emergencias"] .emergency-disclaimer {
+  background: rgba(239, 68, 68, 0.15);
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-xl);
+  margin-bottom: var(--spacing-2xl);
+  text-align: center;
+}
+
+body[data-theme="emergencias"] .emergency-disclaimer strong {
+  display: block;
+  font-size: 1.25rem;
+  color: var(--color-accent);
+  margin-bottom: var(--spacing-sm);
+}
+
+body[data-theme="emergencias"] .emergency-disclaimer p {
+  color: var(--color-text-primary);
+  margin: 0;
+  font-size: 1rem;
+}
+
+body[data-theme="emergencias"] .emergency-phone {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  background: var(--color-accent);
+  color: white;
+  padding: var(--spacing-sm) var(--spacing-lg);
+  border-radius: var(--radius-full);
+  font-weight: 700;
+  font-size: 1.25rem;
+  margin-top: var(--spacing-md);
+}
+
+/* Wizard steps */
+body[data-theme="emergencias"] .wizard-step {
+  display: none;
+}
+
+body[data-theme="emergencias"] .wizard-step.active {
+  display: block;
+}
+
+body[data-theme="emergencias"] .wizard-question {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: var(--spacing-2xl);
+  color: var(--color-text-primary);
+}
+
+/* Emergency option buttons - LARGE and CLEAR */
+body[data-theme="emergencias"] .emergency-options {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-md);
+}
+
+@media (min-width: 640px) {
+  body[data-theme="emergencias"] .emergency-options {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+body[data-theme="emergencias"] .emergency-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 120px;
+  padding: var(--spacing-xl);
+  background: var(--glass-bg);
+  border: 2px solid var(--glass-border);
+  border-radius: var(--radius-xl);
+  color: var(--color-text-primary);
+  font-size: 1.125rem;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  transition: all 150ms ease;
+}
+
+body[data-theme="emergencias"] .emergency-option:hover,
+body[data-theme="emergencias"] .emergency-option:focus {
+  border-color: var(--color-accent);
+  background: rgba(239, 68, 68, 0.1);
+  transform: scale(1.02);
+}
+
+body[data-theme="emergencias"] .emergency-option .icon {
+  font-size: 2.5rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+/* Back button */
+body[data-theme="emergencias"] .btn-back {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  color: var(--color-text-secondary);
+  background: transparent;
+  border: none;
+  padding: var(--spacing-sm) var(--spacing-md);
+  cursor: pointer;
+  font-size: 1rem;
+  margin-bottom: var(--spacing-lg);
+}
+
+body[data-theme="emergencias"] .btn-back:hover {
+  color: var(--color-text-primary);
+}
+
+/* Result/instruction box */
+body[data-theme="emergencias"] .emergency-result {
+  background: var(--glass-bg);
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-2xl);
+}
+
+body[data-theme="emergencias"] .emergency-result h2 {
+  color: var(--color-accent);
+  font-size: 1.5rem;
+  margin-bottom: var(--spacing-lg);
+  text-align: center;
+}
+
+body[data-theme="emergencias"] .instruction-step {
+  display: flex;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+  padding: var(--spacing-md);
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-lg);
+}
+
+body[data-theme="emergencias"] .instruction-step .step-number {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-accent);
+  color: white;
+  font-weight: 700;
+  border-radius: 50%;
+}
+
+body[data-theme="emergencias"] .instruction-step .step-content {
+  flex: 1;
+}
+
+body[data-theme="emergencias"] .instruction-step h4 {
+  font-size: 1rem;
+  margin-bottom: var(--spacing-xs);
+}
+
+body[data-theme="emergencias"] .instruction-step p {
+  margin: 0;
+  font-size: 0.9375rem;
+}
+
+/* Video placeholder */
+body[data-theme="emergencias"] .video-placeholder {
+  background: var(--color-bg-secondary);
+  border: 2px dashed var(--glass-border);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-3xl);
+  text-align: center;
+  margin-top: var(--spacing-xl);
+}
+
+body[data-theme="emergencias"] .video-placeholder p {
+  color: var(--color-text-muted);
+}
+
+/* Restart button */
+body[data-theme="emergencias"] .btn-restart {
+  display: block;
+  width: 100%;
+  margin-top: var(--spacing-xl);
+  padding: var(--spacing-lg);
+  background: transparent;
+  border: 2px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  color: var(--color-text-secondary);
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+body[data-theme="emergencias"] .btn-restart:hover {
+  border-color: var(--color-text-secondary);
+  color: var(--color-text-primary);
+}
+
+/* ========================================
+   EMERGENCY WIZARD - New Interactive Styles
+   ======================================== */
+
+/* Disclaimer box at top */
+body[data-theme="emergencias"] .emergency-disclaimer {
+  background: rgba(239, 68, 68, 0.15);
+  border: 2px solid var(--color-accent);
+  padding: var(--spacing-lg);
+}
+
+body[data-theme="emergencias"] .disclaimer-box {
+  display: flex;
+  gap: var(--spacing-lg);
+  align-items: flex-start;
+  text-align: left;
+}
+
+body[data-theme="emergencias"] .disclaimer-icon {
+  flex-shrink: 0;
+  color: var(--color-accent);
+}
+
+body[data-theme="emergencias"] .disclaimer-content h2 {
+  color: var(--color-accent);
+  font-size: 1.125rem;
+  font-weight: 700;
+  margin-bottom: var(--spacing-xs);
+}
+
+body[data-theme="emergencias"] .disclaimer-content p {
+  color: var(--color-text-primary);
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Emergency numbers section */
+body[data-theme="emergencias"] .emergency-numbers {
+  padding: var(--spacing-lg) 0;
+  background: var(--color-bg-secondary);
+}
+
+body[data-theme="emergencias"] .numbers-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-md);
+}
+
+@media (max-width: 640px) {
+  body[data-theme="emergencias"] .numbers-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+body[data-theme="emergencias"] .emergency-number-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-lg);
+  background: var(--color-accent);
+  border-radius: var(--radius-lg);
+  color: white;
+  text-decoration: none;
+  min-height: 80px;
+  transition: transform 150ms ease, background 150ms ease;
+}
+
+body[data-theme="emergencias"] .emergency-number-btn:hover {
+  background: var(--color-accent-hover);
+  transform: scale(1.02);
+}
+
+body[data-theme="emergencias"] .emergency-number-btn .number {
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+body[data-theme="emergencias"] .emergency-number-btn .label {
+  font-size: 0.75rem;
+  margin-top: var(--spacing-xs);
+  opacity: 0.9;
+  text-align: center;
+}
+
+/* Wizard container */
+body[data-theme="emergencias"] .wizard-container {
+  background: var(--glass-bg);
+  border: 2px solid var(--glass-border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+}
+
+body[data-theme="emergencias"] .wizard-header {
+  text-align: center;
+  margin-bottom: var(--spacing-xl);
+}
+
+body[data-theme="emergencias"] .wizard-nav {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--spacing-md) var(--spacing-lg);
+  background: rgba(0, 0, 0, 0.2);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+body[data-theme="emergencias"] .wizard-back,
+body[data-theme="emergencias"] .wizard-restart {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-sm) var(--spacing-md);
+  background: transparent;
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  color: var(--color-text-secondary);
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 150ms ease;
+}
+
+body[data-theme="emergencias"] .wizard-back:hover,
+body[data-theme="emergencias"] .wizard-restart:hover {
+  border-color: var(--color-text-primary);
+  color: var(--color-text-primary);
+}
+
+body[data-theme="emergencias"] .wizard-content {
+  padding: var(--spacing-xl);
+}
+
+body[data-theme="emergencias"] .wizard-question {
+  font-size: 1.375rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: var(--spacing-lg);
+  color: var(--color-text-primary);
+}
+
+body[data-theme="emergencias"] .wizard-hint {
+  text-align: center;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--spacing-xl);
+  font-size: 0.9375rem;
+}
+
+body[data-theme="emergencias"] .wizard-options {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+body[data-theme="emergencias"] .wizard-option {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60px;
+  padding: var(--spacing-lg);
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  color: var(--color-text-primary);
+  font-size: 1.0625rem;
+  font-weight: 500;
+  text-align: center;
+  cursor: pointer;
+  transition: all 150ms ease;
+}
+
+body[data-theme="emergencias"] .wizard-option:hover,
+body[data-theme="emergencias"] .wizard-option:focus {
+  border-color: var(--color-accent);
+  background: rgba(239, 68, 68, 0.1);
+}
+
+/* Result display */
+body[data-theme="emergencias"] .wizard-result {
+  display: none;
+}
+
+body[data-theme="emergencias"] .result-priority {
+  background: var(--color-accent);
+  color: white;
+  text-align: center;
+  padding: var(--spacing-md);
+  font-weight: 700;
+  font-size: 1rem;
+  border-radius: var(--radius-md);
+  margin-bottom: var(--spacing-lg);
+}
+
+body[data-theme="emergencias"] .result-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-lg);
+  text-align: center;
+}
+
+body[data-theme="emergencias"] .result-steps {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 var(--spacing-xl) 0;
+}
+
+body[data-theme="emergencias"] .result-steps li {
+  display: flex;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--spacing-sm);
+  align-items: flex-start;
+}
+
+body[data-theme="emergencias"] .result-steps .step-number {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-accent);
+  color: white;
+  font-weight: 700;
+  font-size: 0.875rem;
+  border-radius: 50%;
+}
+
+body[data-theme="emergencias"] .result-steps .step-text {
+  flex: 1;
+  color: var(--color-text-primary);
+  line-height: 1.5;
+}
+
+/* Video placeholder in results */
+body[data-theme="emergencias"] .video-placeholder {
+  background: var(--color-bg-secondary);
+  border: 2px dashed var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-xl);
+  text-align: center;
+  margin-bottom: var(--spacing-lg);
+}
+
+body[data-theme="emergencias"] .video-placeholder-icon {
+  color: var(--color-text-muted);
+  margin-bottom: var(--spacing-sm);
+}
+
+body[data-theme="emergencias"] .video-placeholder p {
+  color: var(--color-text-muted);
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+/* Emergency numbers reminder in results */
+body[data-theme="emergencias"] .emergency-numbers-reminder {
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+  text-align: center;
+}
+
+body[data-theme="emergencias"] .emergency-numbers-reminder strong {
+  display: block;
+  color: var(--color-accent);
+  margin-bottom: var(--spacing-sm);
+}
+
+body[data-theme="emergencias"] .numbers-grid {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+body[data-theme="emergencias"] .number-link {
+  background: var(--color-accent);
+  color: white;
+  padding: var(--spacing-xs) var(--spacing-md);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+body[data-theme="emergencias"] .number-link:hover {
+  background: var(--color-accent-hover);
+}
+
+/* Resources section */
+body[data-theme="emergencias"] .resources-section h3 {
+  color: var(--color-text-primary);
+}
+
+body[data-theme="emergencias"] .resources-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--spacing-md);
+}
+
+body[data-theme="emergencias"] .resource-link {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md);
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  font-size: 0.875rem;
+  transition: all 150ms ease;
+}
+
+body[data-theme="emergencias"] .resource-link:hover {
+  border-color: var(--color-text-secondary);
+  color: var(--color-text-primary);
+}
+
+/* Final disclaimer */
+body[data-theme="emergencias"] .final-disclaimer {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-xl);
+}
+
+body[data-theme="emergencias"] .final-disclaimer h3 {
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-md);
+}
+
+body[data-theme="emergencias"] .final-disclaimer p {
+  color: var(--color-text-secondary);
+  margin-bottom: var(--spacing-md);
+  line-height: 1.6;
+}
+
+body[data-theme="emergencias"] .final-disclaimer ul {
+  list-style: disc;
+  padding-left: var(--spacing-lg);
+  margin-bottom: var(--spacing-md);
+  color: var(--color-text-secondary);
+}
+
+body[data-theme="emergencias"] .final-disclaimer ul li {
+  margin-bottom: var(--spacing-xs);
+}

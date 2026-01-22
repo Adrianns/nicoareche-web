@@ -1,0 +1,68 @@
+/* ========================================
+   THEME: INFANTIL
+   Sky blue + violet palette for child safety sections
+   ======================================== */
+
+body[data-theme="infantil"] {
+  --color-accent: #0ea5e9;
+  --color-accent-hover: #0284c7;
+  --color-accent-light: #38bdf8;
+  --color-accent-rgb: 14, 165, 233;
+
+  /* Secondary accent for this theme */
+  --color-accent-secondary: #8b5cf6;
+  --color-accent-secondary-rgb: 139, 92, 246;
+}
+
+/* Section-specific styles */
+body[data-theme="infantil"] .hero-section {
+  background: linear-gradient(135deg,
+    rgba(14, 165, 233, 0.1) 0%,
+    rgba(139, 92, 246, 0.05) 100%
+  );
+}
+
+body[data-theme="infantil"] .service-card .icon-wrapper {
+  background: linear-gradient(135deg,
+    rgba(14, 165, 233, 0.2) 0%,
+    rgba(139, 92, 246, 0.2) 100%
+  );
+  border-color: rgba(14, 165, 233, 0.3);
+}
+
+/* Age group selector */
+body[data-theme="infantil"] .age-selector {
+  display: flex;
+  gap: var(--spacing-sm);
+  flex-wrap: wrap;
+}
+
+body[data-theme="infantil"] .age-option {
+  padding: var(--spacing-sm) var(--spacing-md);
+  background: var(--glass-bg);
+  border: 2px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+body[data-theme="infantil"] .age-option:hover,
+body[data-theme="infantil"] .age-option.active {
+  border-color: var(--color-accent);
+  background: rgba(14, 165, 233, 0.1);
+}
+
+body[data-theme="infantil"] .age-option .icon {
+  font-size: 2rem;
+  margin-bottom: var(--spacing-xs);
+  display: block;
+  text-align: center;
+}
+
+/* Safety seat diagram area */
+body[data-theme="infantil"] .diagram-container {
+  background: var(--glass-bg);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-xl);
+  text-align: center;
+}

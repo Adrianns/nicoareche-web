@@ -1,0 +1,43 @@
+/* ========================================
+   THEME: DOMESTICA
+   Teal preventive palette for home safety sections
+   ======================================== */
+
+body[data-theme="domestica"] {
+  --color-accent: #0d9488;
+  --color-accent-hover: #0f766e;
+  --color-accent-light: #14b8a6;
+  --color-accent-rgb: 13, 148, 136;
+}
+
+/* Section-specific styles */
+body[data-theme="domestica"] .hero-section {
+  background: linear-gradient(135deg,
+    rgba(13, 148, 136, 0.1) 0%,
+    rgba(15, 118, 110, 0.05) 100%
+  );
+}
+
+body[data-theme="domestica"] .service-card .icon-wrapper {
+  background: linear-gradient(135deg,
+    rgba(13, 148, 136, 0.2) 0%,
+    rgba(20, 184, 166, 0.2) 100%
+  );
+  border-color: rgba(13, 148, 136, 0.3);
+}
+
+/* Home safety checklist styles */
+body[data-theme="domestica"] .checklist-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md);
+  background: var(--glass-bg);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--spacing-sm);
+}
+
+body[data-theme="domestica"] .checklist-item .check-icon {
+  color: var(--color-accent);
+  flex-shrink: 0;
+}

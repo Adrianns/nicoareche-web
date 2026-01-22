@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guía interactiva de emergencias. Instrucciones paso a paso para situaciones de primeros auxilios. No sustituye a servicios de emergencia.">
+
+  <title>Guía de Emergencias | nicoareche - Prevención de Riesgos</title>
+
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/themes/theme-emergencias.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: { colors: { 'accent': '#ef4444' } } }
+    }
+  </script>
+</head>
+<body data-theme="emergencias" class="min-h-screen flex flex-col">
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- Header - Simplified for emergencies -->
+  <header class="nav-header">
+    <div class="container">
+      <nav class="nav-container">
+        <a href="../index.html" class="nav-logo">
+          <span class="text-xl font-bold">nicoareche</span>
+        </a>
+        <div class="nav-menu">
+          <a href="../index.html" class="nav-link">Inicio</a>
+          <a href="contacto.html" class="nav-link">Contacto</a>
+        </div>
+        <button id="mobileMenuToggle" class="nav-mobile-toggle" aria-label="Abrir menú">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </nav>
+    </div>
+    <nav id="mobileMenu" class="nav-mobile">
+      <a href="../index.html">Inicio</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main-content flex-1">
+
+    <!-- Critical Disclaimer - Always visible at top -->
+    <section class="emergency-disclaimer">
+      <div class="container">
+        <div class="disclaimer-box">
+          <div class="disclaimer-icon">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+            </svg>
+          </div>
+          <div class="disclaimer-content">
+            <h2>AVISO IMPORTANTE</h2>
+            <p>
+              Esta guía es <strong>únicamente orientativa</strong> y no sustituye la atención médica profesional ni los servicios de emergencia.
+              <strong>Ante cualquier emergencia real, llamá primero al 107 (SAME) o 911.</strong>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Emergency Numbers - Quick Access -->
+    <section class="emergency-numbers">
+      <div class="container">
+        <div class="numbers-container">
+          <a href="tel:107" class="emergency-number-btn">
+            <span class="number">107</span>
+            <span class="label">SAME - Emergencias Médicas</span>
+          </a>
+          <a href="tel:911" class="emergency-number-btn">
+            <span class="number">911</span>
+            <span class="label">Emergencias General</span>
+          </a>
+          <a href="tel:104" class="emergency-number-btn">
+            <span class="number">104</span>
+            <span class="label">Bomberos</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Emergency Wizard -->
+    <section class="section py-8">
+      <div class="container">
+        <div class="max-w-2xl mx-auto">
+
+          <div class="wizard-header">
+            <h1 class="text-2xl md:text-3xl font-bold mb-2">Guía de Emergencias</h1>
+            <p class="text-gray-300">Seleccioná la situación para recibir instrucciones paso a paso</p>
+          </div>
+
+          <!-- Interactive Wizard -->
+          <div id="emergency-wizard" class="wizard-container">
+
+            <div class="wizard-nav">
+              <button class="wizard-back" style="display: none;">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                </svg>
+                Volver
+              </button>
+              <button class="wizard-restart">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                </svg>
+                Reiniciar
+              </button>
+            </div>
+
+            <div class="wizard-content">
+              <h2 class="wizard-question"></h2>
+              <p class="wizard-hint"></p>
+              <div class="wizard-options"></div>
+              <div class="wizard-result"></div>
+            </div>
+
+          </div>
+
+          <!-- Additional Resources -->
+          <div class="resources-section mt-8">
+            <h3 class="text-lg font-semibold mb-4">Recursos Adicionales</h3>
+            <div class="resources-grid">
+              <a href="descargas.html" class="resource-link">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                </svg>
+                Descargar guías imprimibles
+              </a>
+              <a href="https://www.cruzroja.org.uy" target="_blank" rel="noopener" class="resource-link">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                </svg>
+                Cruz Roja Uruguaya
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Disclaimer -->
+    <section class="section py-8">
+      <div class="container">
+        <div class="max-w-2xl mx-auto">
+          <div class="final-disclaimer">
+            <h3>Sobre esta guía</h3>
+            <p>
+              El contenido de esta guía de emergencias tiene fines educativos e informativos. Ha sido elaborado siguiendo protocolos generales de primeros auxilios, pero <strong>no reemplaza</strong>:
+            </p>
+            <ul>
+              <li>La atención médica profesional</li>
+              <li>Un curso certificado de primeros auxilios</li>
+              <li>Las instrucciones de los servicios de emergencia</li>
+            </ul>
+            <p>
+              <strong>Ante una emergencia real:</strong> Llamá siempre primero al 107 (SAME) o 911. El personal de emergencias puede guiarte por teléfono mientras esperás la ayuda.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer - Simplified -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2025 nicoareche - Prevención de Riesgos</p>
+        <p class="mt-2">
+          <a href="../legal/privacidad.html" class="text-gray-400 hover:text-white">Privacidad</a> ·
+          <a href="../legal/aviso-legal.html" class="text-gray-400 hover:text-white">Aviso Legal</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/emergencias.js"></script>
+</body>
+</html>

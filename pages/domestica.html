@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Asesoramiento en seguridad y prevención para el hogar en Uruguay. Protegé a tu familia con consejos profesionales.">
+
+  <title>Seguridad Doméstica | nicoareche - Prevención de Riesgos</title>
+
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/themes/theme-domestica.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: { colors: { 'accent': '#0d9488' } } }
+    }
+  </script>
+</head>
+<body data-theme="domestica" class="min-h-screen flex flex-col">
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- Header -->
+  <header class="nav-header">
+    <div class="container">
+      <nav class="nav-container">
+        <a href="../index.html" class="nav-logo">
+          <span class="text-xl font-bold">nicoareche</span>
+        </a>
+        <div class="nav-menu">
+          <div class="nav-dropdown">
+            <button class="nav-link">Servicios <svg class="w-4 h-4 ml-1 inline-block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></button>
+            <div class="nav-dropdown-content">
+              <a href="industria.html">Industria y Comercio</a>
+              <a href="bomberos.html">Habilitación Bomberos</a>
+              <a href="dea.html">Desfibriladores DEA</a>
+              <a href="domestica.html">Seguridad Doméstica</a>
+              <a href="retencion-infantil.html">Retención Infantil</a>
+            </div>
+          </div>
+          <a href="emergencias.html" class="nav-link nav-link-alert">Emergencias</a>
+          <a href="descargas.html" class="nav-link">Descargas</a>
+          <a href="sobre-mi.html" class="nav-link">Sobre Mí</a>
+          <a href="contacto.html" class="btn btn-primary btn-sm">Contacto</a>
+          <button id="darkModeToggle" class="nav-link p-2" aria-label="Cambiar tema">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+          </button>
+        </div>
+        <button id="mobileMenuToggle" class="nav-mobile-toggle" aria-label="Abrir menú">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </nav>
+    </div>
+    <nav id="mobileMenu" class="nav-mobile">
+      <a href="industria.html">Industria y Comercio</a>
+      <a href="bomberos.html">Habilitación Bomberos</a>
+      <a href="dea.html">Desfibriladores DEA</a>
+      <a href="domestica.html">Seguridad Doméstica</a>
+      <a href="retencion-infantil.html">Retención Infantil</a>
+      <div class="mt-4 pt-4 border-t border-white/10">
+        <a href="emergencias.html" class="text-red-400">Emergencias</a>
+        <a href="sobre-mi.html">Sobre Mí</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main-content flex-1">
+
+    <!-- Hero Section -->
+    <section class="hero-section py-16 md:py-24">
+      <div class="container">
+        <div class="max-w-3xl">
+          <span class="badge badge-domestica mb-4">Seguridad Doméstica</span>
+          <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-6">
+            Protegé tu Hogar y tu Familia
+          </h1>
+          <p class="text-lg text-gray-400 mb-8">
+            Asesoramiento personalizado en prevención de riesgos domésticos. Te ayudo a identificar peligros y crear un ambiente más seguro para vos y tu familia.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a href="contacto.html" class="btn btn-primary">Solicitar Asesoramiento</a>
+            <a href="#areas" class="btn btn-secondary">Ver Áreas</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Section -->
+    <section class="section py-16" style="background: var(--color-bg-secondary);">
+      <div class="container">
+        <div class="max-w-3xl mx-auto">
+          <h2 class="text-2xl font-bold mb-6">¿Por qué la seguridad en el hogar?</h2>
+          <div class="glass-card p-8 space-y-4 text-gray-300">
+            <p>
+              El hogar debería ser el lugar más seguro, pero muchas veces pasamos por alto riesgos cotidianos que pueden prevenirse con medidas simples.
+            </p>
+            <p>
+              Los accidentes domésticos son una de las principales causas de lesiones, especialmente en niños y adultos mayores. La buena noticia es que la mayoría son completamente prevenibles.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6">
+              <div class="text-center p-4 bg-white/5 rounded-lg">
+                <div class="text-3xl font-bold text-teal-400">70%</div>
+                <p class="text-sm text-gray-400 mt-1">de accidentes son prevenibles</p>
+              </div>
+              <div class="text-center p-4 bg-white/5 rounded-lg">
+                <div class="text-3xl font-bold text-teal-400">#1</div>
+                <p class="text-sm text-gray-400 mt-1">causa de lesiones en niños</p>
+              </div>
+              <div class="text-center p-4 bg-white/5 rounded-lg">
+                <div class="text-3xl font-bold text-teal-400">60%</div>
+                <p class="text-sm text-gray-400 mt-1">ocurren en cocina y baño</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Areas Section -->
+    <section id="areas" class="section py-16">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Áreas de Asesoramiento</h2>
+          <p class="section-subtitle">Revisamos cada espacio de tu hogar</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+
+          <div class="glass-card p-6">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="w-12 h-12 rounded-lg bg-teal-900/30 flex items-center justify-center">
+                <svg class="w-6 h-6 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.879 16.121A3 3 0 1012.015 11L11 14H9c0 .768.293 1.536.879 2.121z"/>
+                </svg>
+              </div>
+              <h3 class="font-semibold text-lg">Prevención de Incendios</h3>
+            </div>
+            <ul class="text-gray-400 space-y-2 text-sm">
+              <li>• Ubicación de detectores de humo</li>
+              <li>• Revisión de instalaciones eléctricas</li>
+              <li>• Almacenamiento seguro de inflamables</li>
+              <li>• Plan de evacuación familiar</li>
+            </ul>
+          </div>
+
+          <div class="glass-card p-6">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="w-12 h-12 rounded-lg bg-teal-900/30 flex items-center justify-center">
+                <svg class="w-6 h-6 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                </svg>
+              </div>
+              <h3 class="font-semibold text-lg">Seguridad Eléctrica</h3>
+            </div>
+            <ul class="text-gray-400 space-y-2 text-sm">
+              <li>• Protectores para enchufes</li>
+              <li>• Revisión de cables y conexiones</li>
+              <li>• Uso seguro de electrodomésticos</li>
+              <li>• Disyuntores y puesta a tierra</li>
+            </ul>
+          </div>
+
+          <div class="glass-card p-6">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="w-12 h-12 rounded-lg bg-teal-900/30 flex items-center justify-center">
+                <svg class="w-6 h-6 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707"/>
+                </svg>
+              </div>
+              <h3 class="font-semibold text-lg">Cocina Segura</h3>
+            </div>
+            <ul class="text-gray-400 space-y-2 text-sm">
+              <li>• Prevención de quemaduras</li>
+              <li>• Almacenamiento de productos de limpieza</li>
+              <li>• Prevención de incendios en cocina</li>
+              <li>• Uso seguro de gas y electrodomésticos</li>
+            </ul>
+          </div>
+
+          <div class="glass-card p-6">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="w-12 h-12 rounded-lg bg-teal-900/30 flex items-center justify-center">
+                <svg class="w-6 h-6 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                </svg>
+              </div>
+              <h3 class="font-semibold text-lg">Baño Seguro</h3>
+            </div>
+            <ul class="text-gray-400 space-y-2 text-sm">
+              <li>• Prevención de caídas y resbalones</li>
+              <li>• Barras de apoyo y alfombras antideslizantes</li>
+              <li>• Almacenamiento de medicamentos</li>
+              <li>• Temperatura segura del agua</li>
+            </ul>
+          </div>
+
+          <div class="glass-card p-6">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="w-12 h-12 rounded-lg bg-teal-900/30 flex items-center justify-center">
+                <svg class="w-6 h-6 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197m13.5-9a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"/>
+                </svg>
+              </div>
+              <h3 class="font-semibold text-lg">Espacios para Niños</h3>
+            </div>
+            <ul class="text-gray-400 space-y-2 text-sm">
+              <li>• Protección de escaleras y balcones</li>
+              <li>• Esquineros y protectores de muebles</li>
+              <li>• Objetos pequeños y asfixia</li>
+              <li>• Seguridad en dormitorios</li>
+            </ul>
+          </div>
+
+          <div class="glass-card p-6">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="w-12 h-12 rounded-lg bg-teal-900/30 flex items-center justify-center">
+                <svg class="w-6 h-6 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+                </svg>
+              </div>
+              <h3 class="font-semibold text-lg">Adultos Mayores</h3>
+            </div>
+            <ul class="text-gray-400 space-y-2 text-sm">
+              <li>• Prevención de caídas</li>
+              <li>• Iluminación adecuada</li>
+              <li>• Accesibilidad y movilidad</li>
+              <li>• Organización de medicamentos</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Details -->
+    <section class="section py-16" style="background: var(--color-bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">¿Cómo funciona?</h2>
+          <p class="section-subtitle">Un proceso simple y personalizado</p>
+        </div>
+
+        <div class="max-w-3xl mx-auto space-y-6">
+
+          <div class="glass-card p-6 flex gap-6 items-start">
+            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-teal-900/30 flex items-center justify-center text-teal-400 font-bold text-xl">1</div>
+            <div>
+              <h3 class="font-semibold text-lg mb-2">Conversación Inicial</h3>
+              <p class="text-gray-400">Me contás sobre tu hogar, quiénes viven allí, y cualquier preocupación específica que tengas. Esto me ayuda a personalizar la evaluación.</p>
+            </div>
+          </div>
+
+          <div class="glass-card p-6 flex gap-6 items-start">
+            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-teal-900/30 flex items-center justify-center text-teal-400 font-bold text-xl">2</div>
+            <div>
+              <h3 class="font-semibold text-lg mb-2">Visita al Hogar</h3>
+              <p class="text-gray-400">Realizo una visita para evaluar cada área de tu casa, identificando riesgos potenciales y oportunidades de mejora.</p>
+            </div>
+          </div>
+
+          <div class="glass-card p-6 flex gap-6 items-start">
+            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-teal-900/30 flex items-center justify-center text-teal-400 font-bold text-xl">3</div>
+            <div>
+              <h3 class="font-semibold text-lg mb-2">Informe y Recomendaciones</h3>
+              <p class="text-gray-400">Te entrego un informe detallado con las observaciones y recomendaciones priorizadas según urgencia y costo.</p>
+            </div>
+          </div>
+
+          <div class="glass-card p-6 flex gap-6 items-start">
+            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-teal-900/30 flex items-center justify-center text-teal-400 font-bold text-xl">4</div>
+            <div>
+              <h3 class="font-semibold text-lg mb-2">Acompañamiento</h3>
+              <p class="text-gray-400">Te asesoro en la implementación de las mejoras y quedo disponible para consultas posteriores.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Target Audience -->
+    <section class="section py-16">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">¿Para quién es este servicio?</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 max-w-4xl mx-auto">
+          <div class="glass-card p-4 text-center">
+            <div class="text-3xl mb-2">👶</div>
+            <p class="font-medium">Familias con bebés</p>
+            <p class="text-sm text-gray-400 mt-1">Preparar el hogar para los más pequeños</p>
+          </div>
+          <div class="glass-card p-4 text-center">
+            <div class="text-3xl mb-2">👴</div>
+            <p class="font-medium">Adultos mayores</p>
+            <p class="text-sm text-gray-400 mt-1">Adaptar el hogar para mayor autonomía</p>
+          </div>
+          <div class="glass-card p-4 text-center">
+            <div class="text-3xl mb-2">🏠</div>
+            <p class="font-medium">Propietarios nuevos</p>
+            <p class="text-sm text-gray-400 mt-1">Evaluación de casa nueva o usada</p>
+          </div>
+          <div class="glass-card p-4 text-center">
+            <div class="text-3xl mb-2">🐕</div>
+            <p class="font-medium">Dueños de mascotas</p>
+            <p class="text-sm text-gray-400 mt-1">Seguridad para toda la familia</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Disclaimer -->
+    <section class="section py-8">
+      <div class="container">
+        <div class="max-w-3xl mx-auto">
+          <div class="disclaimer disclaimer-info">
+            <strong>Nota sobre el servicio</strong>
+            <p>
+              El asesoramiento en seguridad doméstica tiene carácter educativo y preventivo. Las recomendaciones se basan en buenas prácticas de seguridad, pero no sustituyen el trabajo de profesionales especializados cuando se requieran instalaciones o modificaciones estructurales.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section py-16" style="background: var(--color-bg-secondary);">
+      <div class="container">
+        <div class="max-w-2xl mx-auto text-center">
+          <h2 class="text-2xl md:text-3xl font-bold mb-4">¿Querés hacer tu hogar más seguro?</h2>
+          <p class="text-gray-400 mb-8">
+            Consultame sin compromiso. Te cuento más sobre el proceso y cómo puedo ayudarte.
+          </p>
+          <a href="contacto.html" class="btn btn-primary btn-lg">
+            Solicitar Asesoramiento
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="nav-logo mb-4 inline-block"><span class="text-xl font-bold">nicoareche</span></a>
+          <p>Especialista en prevención de riesgos laborales y seguridad integral. Uruguay.</p>
+        </div>
+        <div>
+          <h4>Servicios</h4>
+          <ul class="footer-links">
+            <li><a href="industria.html">Industria y Comercio</a></li>
+            <li><a href="bomberos.html">Habilitación Bomberos</a></li>
+            <li><a href="dea.html">Desfibriladores DEA</a></li>
+            <li><a href="domestica.html">Seguridad Doméstica</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Recursos</h4>
+          <ul class="footer-links">
+            <li><a href="emergencias.html">Guía de Emergencias</a></li>
+            <li><a href="descargas.html">Material Educativo</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul class="footer-links">
+            <li><a href="../legal/privacidad.html">Privacidad</a></li>
+            <li><a href="../legal/cookies.html">Cookies</a></li>
+            <li><a href="../legal/aviso-legal.html">Aviso Legal</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 nicoareche - Prevención de Riesgos</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/navigation.js"></script>
+</body>
+</html>
