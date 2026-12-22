@@ -6,6 +6,8 @@
 (function() {
   'use strict';
 
+  const english = document.documentElement.lang === 'en';
+
   // ========================================
   // DARK MODE TOGGLE
   // ========================================
@@ -58,7 +60,8 @@
 
       // Update aria-label
       toggleBtn.setAttribute('aria-label',
-        isLight ? 'Activar modo oscuro' : 'Activar modo claro'
+        english ? (isLight ? 'Enable dark mode' : 'Enable light mode')
+          : (isLight ? 'Activar modo oscuro' : 'Activar modo claro')
       );
     }
   };
@@ -139,7 +142,7 @@
       // Required check
       if (field.required && !value) {
         isValid = false;
-        errorMessage = 'Este campo es obligatorio';
+        errorMessage = english ? 'This field is required' : 'Este campo es obligatorio';
       }
 
       // Email check
@@ -147,7 +150,7 @@
         const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
         if (!emailRegex.test(value)) {
           isValid = false;
-          errorMessage = 'Ingresa un email válido';
+          errorMessage = english ? 'Enter a valid email address' : 'Ingresa un email válido';
         }
       }
 
@@ -156,7 +159,7 @@
         const phoneRegex = /^[\d\s\-\+\(\)]{8,}$/;
         if (!phoneRegex.test(value)) {
           isValid = false;
-          errorMessage = 'Ingresa un teléfono válido';
+          errorMessage = english ? 'Enter a valid phone number' : 'Ingresa un teléfono válido';
         }
       }
 
@@ -226,12 +229,12 @@
             gap: var(--spacing-md);
           ">
             <p style="margin: 0; flex: 1; min-width: 200px; font-size: 0.9375rem;">
-              Utilizamos cookies para mejorar tu experiencia.
-              <a href="/legal/cookies.html" style="text-decoration: underline;">Más información</a>
+              ${english ? 'We use cookies to improve your experience.' : 'Utilizamos cookies para mejorar tu experiencia.'}
+              <a href="/legal/cookies.html" style="text-decoration: underline;">${english ? 'Learn more' : 'Más información'}</a>
             </p>
             <div style="display: flex; gap: var(--spacing-sm);">
-              <button id="cookie-reject" class="btn btn-ghost btn-sm">Rechazar</button>
-              <button id="cookie-accept" class="btn btn-primary btn-sm">Aceptar</button>
+              <button id="cookie-reject" class="btn btn-ghost btn-sm">${english ? 'Reject' : 'Rechazar'}</button>
+              <button id="cookie-accept" class="btn btn-primary btn-sm">${english ? 'Accept' : 'Aceptar'}</button>
             </div>
           </div>
         </div>
