@@ -277,18 +277,6 @@ body[data-theme="emergencias"] .emergency-numbers {
   background: var(--color-bg-secondary);
 }
 
-body[data-theme="emergencias"] .numbers-container {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: var(--spacing-md);
-}
-
-@media (max-width: 640px) {
-  body[data-theme="emergencias"] .numbers-container {
-    grid-template-columns: 1fr;
-  }
-}
-
 body[data-theme="emergencias"] .emergency-number-btn {
   display: flex;
   flex-direction: column;

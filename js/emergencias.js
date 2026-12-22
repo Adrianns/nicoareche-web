@@ -36,7 +36,7 @@ const EmergencyGuide = (function() {
         'Mantené a la persona acostada y cómoda',
         'No la muevas si sospechás lesión en columna',
         'Aflojá ropa ajustada',
-        'Llamá al 107 (SAME) o 911 y describí la situación',
+        'Llamá al 911 y describí la situación',
         'Quedáte con la persona hasta que llegue la ayuda',
         'Observá si hay cambios en su estado'
       ]
@@ -53,7 +53,7 @@ const EmergencyGuide = (function() {
       result: true,
       title: 'Posición lateral de seguridad',
       steps: [
-        'Llamá inmediatamente al 107 (SAME) o 911',
+        'Llamá inmediatamente al 911',
         'Colocá a la persona de costado (posición lateral de seguridad)',
         'Aseguráte de que la vía aérea esté despejada',
         'Cubríla para mantenerla tibia',
@@ -66,7 +66,7 @@ const EmergencyGuide = (function() {
       title: 'Iniciar RCP',
       priority: 'critical',
       steps: [
-        'Llamá al 107 (SAME) o 911 AHORA o pedile a alguien que lo haga',
+        'Llamá al 911 AHORA o pedile a alguien que lo haga',
         'Colocá a la persona boca arriba en superficie dura',
         'Arrodilláte junto a ella a la altura del pecho',
         'Colocá el talón de una mano en el centro del pecho',
@@ -109,7 +109,7 @@ const EmergencyGuide = (function() {
       title: 'Maniobra de Heimlich - Adulto',
       priority: 'critical',
       steps: [
-        'Llamá al 107/911 o pedí que alguien llame',
+        'Llamá al 911 o pedí que alguien llame',
         'Paráte detrás de la persona',
         'Rodeála con tus brazos a la altura de la cintura',
         'Hacé un puño con una mano y colocálo arriba del ombligo',
@@ -143,7 +143,7 @@ const EmergencyGuide = (function() {
       title: 'Maniobra para bebé atragantado',
       priority: 'critical',
       steps: [
-        'Llamá al 107/911 o pedí que alguien llame',
+        'Llamá al 911 o pedí que alguien llame',
         'Sentáte y colocá al bebé boca abajo sobre tu antebrazo',
         'Sostené la cabeza con tu mano (más baja que el cuerpo)',
         'Da 5 golpes firmes entre los omóplatos con el talón de la mano',
@@ -187,7 +187,7 @@ const EmergencyGuide = (function() {
         'Enjuagá con abundante agua corriente',
         'Continuá el lavado por al menos 20 minutos',
         'NO neutralices con otras sustancias',
-        'Llamá al 107/911',
+        'Llamá al 911',
         'Identificá el producto si es posible para informar a emergencias'
       ]
     },
@@ -198,7 +198,7 @@ const EmergencyGuide = (function() {
       steps: [
         'NO toques a la persona si aún está en contacto con la fuente',
         'Cortá la electricidad si es posible',
-        'Llamá al 107/911 inmediatamente',
+        'Llamá al 911 inmediatamente',
         'Si no respira, iniciá RCP',
         'Las quemaduras eléctricas pueden ser graves internamente',
         'Toda quemadura eléctrica requiere evaluación médica',
@@ -232,7 +232,7 @@ const EmergencyGuide = (function() {
       title: 'Sangrado abundante',
       priority: 'critical',
       steps: [
-        'Llamá al 107/911 inmediatamente',
+        'Llamá al 911 inmediatamente',
         'Usá guantes o bolsa plástica para protegerte',
         'Aplicá presión directa y firme sobre la herida',
         'Usá trapo, toalla o ropa limpia si no tenés gasa',
@@ -262,7 +262,7 @@ const EmergencyGuide = (function() {
         'Colocá algo suave bajo su cabeza si es posible',
         'Aflojá ropa ajustada en el cuello',
         'Controlá el tiempo de la convulsión',
-        'Llamá al 107/911 si dura más de 5 minutos'
+        'Llamá al 911 si dura más de 5 minutos'
       ]
     },
     seizure_after: {
@@ -382,7 +382,7 @@ const EmergencyGuide = (function() {
 
     // Priority indicator
     if (node.priority === 'critical') {
-      html += '<div class="result-priority">SITUACIÓN CRÍTICA - Llamá al 107/911</div>';
+      html += '<div class="result-priority">SITUACIÓN CRÍTICA - Llamá al 911</div>';
     }
 
     // Title
@@ -413,11 +413,9 @@ const EmergencyGuide = (function() {
     // Emergency numbers reminder
     html += `
       <div class="emergency-numbers-reminder">
-        <strong>Números de Emergencia:</strong>
+        <strong>Número de emergencia:</strong>
         <div class="numbers-grid">
-          <a href="tel:107" class="number-link">107 - SAME</a>
           <a href="tel:911" class="number-link">911 - Emergencias</a>
-          <a href="tel:104" class="number-link">104 - Bomberos</a>
         </div>
       </div>
     `;
