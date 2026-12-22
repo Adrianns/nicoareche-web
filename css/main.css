@@ -74,14 +74,17 @@
 }
 
 /* ----------------------------------------
-   DARK MODE (DEFAULT)
-   According to brief: dark mode is mandatory from start
+   THEME (light by default)
    ---------------------------------------- */
 html {
+  color-scheme: light;
+}
+
+html.dark-mode {
   color-scheme: dark;
 }
 
-body {
+.dark-mode body {
   --color-bg-primary: #0f172a;
   --color-bg-secondary: #1e293b;
   --color-bg-tertiary: #334155;
@@ -98,8 +101,7 @@ body {
   --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4);
 }
 
-/* Light mode override (user toggle) */
-body.light-mode {
+body {
   --color-bg-primary: #f8fafc;
   --color-bg-secondary: #e2e8f0;
   --color-bg-tertiary: #cbd5e1;

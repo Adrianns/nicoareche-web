@@ -12,15 +12,18 @@
   const DarkMode = {
     STORAGE_KEY: 'nicoareche-theme',
 
-    init() {
-      // Check for saved preference or default to dark
-      const savedTheme = localStorage.getItem(this.STORAGE_KEY);
-
-      if (savedTheme === 'light') {
-        document.body.classList.add('light-mode');
+    // Run in the head before the browser paints any content.
+    restore() {
+      try {
+        if (localStorage.getItem(this.STORAGE_KEY) === 'dark') {
+          document.documentElement.classList.add('dark-mode');
+        }
+      } catch {
+        // Storage may be blocked. Keep the default light theme.
       }
-      // Default is dark mode (no class needed)
+    },
 
+    init() {
       this.bindToggle();
       this.updateToggleIcon();
     },
@@ -33,9 +36,12 @@
     },
 
     toggle() {
-      document.body.classList.toggle('light-mode');
-      const isLight = document.body.classList.contains('light-mode');
-      localStorage.setItem(this.STORAGE_KEY, isLight ? 'light' : 'dark');
+      const dark = document.documentElement.classList.toggle('dark-mode');
+      try {
+        localStorage.setItem(this.STORAGE_KEY, dark ? 'dark' : 'light');
+      } catch {
+        // The toggle still works for this page without storage.
+      }
       this.updateToggleIcon();
     },
 
@@ -43,11 +49,11 @@
       const toggleBtn = document.getElementById('darkModeToggle');
       if (!toggleBtn) return;
 
-      const isLight = document.body.classList.contains('light-mode');
-      const icon = toggleBtn.querySelector('.icon-sun, .icon-moon');
-
-      if (icon) {
-        icon.className = isLight ? 'icon-moon' : 'icon-sun';
+      const isLight = !document.documentElement.classList.contains('dark-mode');
+      const path = toggleBtn.querySelector('svg path');
+      if (path) {
+        path.dataset.sun ??= path.getAttribute('d');
+        path.setAttribute('d', isLight ? 'M21 12.8A9 9 0 0 1 11.2 3 9 9 0 1 0 21 12.8Z' : path.dataset.sun);
       }
 
       // Update aria-label
@@ -350,6 +356,7 @@
   // ========================================
   // INITIALIZATION
   // ========================================
+  DarkMode.restore();
   document.addEventListener('DOMContentLoaded', () => {
     DarkMode.init();
     SmoothScroll.init();
