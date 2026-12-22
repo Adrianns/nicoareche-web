@@ -1,10 +1,12 @@
-FROM nginx:alpine AS regional
+FROM python:3.13-alpine AS regional
 WORKDIR /source
 COPY *.html ./
 COPY legal/ legal/
 COPY pages/ pages/
 COPY scripts/build-regions.sh ./
-RUN sh build-regions.sh /site
+COPY i18n/ i18n/
+COPY scripts/build-languages.py ./
+RUN sh build-regions.sh /site && python build-languages.py /site
 
 # Use nginx alpine for a lightweight image
 FROM nginx:alpine
