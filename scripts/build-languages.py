@@ -1,4 +1,5 @@
 """Generate localized HTML only after private routes and links have been filtered."""
+import hashlib
 import json
 import re
 import sys
@@ -60,11 +61,21 @@ def selector(html, lang):
         f'<span aria-hidden="true">{flag}</span> {target.upper()}</button>'
     )
     html = html.replace(menu, button + menu)
-    html = re.sub(r'((?:css/components.css|js/[\w-]+.js))"', r'\1?v=i18n1"', html)
     return html.replace("</head>", '<script defer src="/js/language.js"></script></head>')
 
 
 def build(site):
+    # Nginx caches these URLs as immutable for a year, so changing the
+    # contents must also change the URL used by every localized page.
+    versions = {
+        str(path): hashlib.sha256(path.read_bytes()).hexdigest()[:16]
+        for kind in ("css", "js")
+        for path in Path(kind).rglob(f"*.{kind}")
+    }
+
+    def versioned(match):
+        return f"{match[0]}?v={versions[match[1]]}"
+
     shared = Path("i18n/en.json")
     extra = Path("i18n/emergency.en.json")
     active = shared.exists() and extra.exists()
@@ -86,7 +97,10 @@ def build(site):
             for lang, page in (("es", html), ("en", english)):
                 dest = root / lang / src.relative_to(root)
                 dest.parent.mkdir(parents=True, exist_ok=True)
-                dest.write_text(page)
+                dest.write_text(re.sub(
+                    r'(?:href|src)="(?:[./]*)((?:css|js)/[\w/-]+\.(?:css|js))(?=")',
+                    versioned, page,
+                ))
             src.unlink()
     (site / "language.conf").write_text(
         'map $cookie_nico_lang $language { default $default_language; en en; es es; }'
