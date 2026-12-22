@@ -29,7 +29,7 @@ class Translator(HTMLParser):
                 continue
             if tag == "html" and name == "lang":
                 value = "en"
-            elif name in ("title", "alt", "placeholder", "aria-label", "aria-description") or (
+            elif (name == "href" and value.startswith("https://wa.me/")) or name in ("title", "alt", "placeholder", "aria-label", "aria-description") or (
                 tag == "meta" and name == "content"
             ):
                 value = "en_US" if value == "es_UY" else self.translate(value)
