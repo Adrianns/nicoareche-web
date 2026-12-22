@@ -451,8 +451,64 @@
   border-bottom: 1px solid var(--glass-border);
 }
 
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .nav-menu {
+    gap: var(--spacing-sm);
+  }
+}
+
+/* Bilingual lockup: scale the mark and the lettering as one unit. */
+.nav-container .nav-logo,
 .nav-mobile-header .nav-logo {
-  font-size: 1.125rem;
+  gap: .32em;
+  font-size: clamp(16px, 1.68vw, 22px);
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.nav-container .nav-logo::before,
+.nav-mobile-header .nav-logo::before {
+  content: "";
+  width: 3.75em;
+  aspect-ratio: 420 / 216;
+  background-color: var(--color-text-primary);
+  mask: url("../assets/isotipo.svg") center / contain no-repeat;
+}
+
+.brand-name {
+  font-weight: 800;
+  color: #064388;
+}
+
+.brand-name span {
+  color: #087e90;
+  background: linear-gradient(90deg, #0a809f, #118674);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+:is(.dark-mode, [data-theme="emergencias"]) .brand-name {
+  color: #86bcff;
+}
+
+:is(.dark-mode, [data-theme="emergencias"]) .brand-name span {
+  background-image: linear-gradient(90deg, #53cae8, #50ddbe);
+}
+
+.brand-name::after {
+  content: "PREVENCIÓN";
+  display: block;
+  margin-top: .35em;
+  font-size: .48em;
+  font-weight: 700;
+  letter-spacing: .14em;
+  color: var(--color-text-secondary);
+}
+
+.brand-name:lang(en)::after {
+  content: "SAFETY";
+  text-align: right;
+  letter-spacing: .22em;
 }
 
 .nav-mobile-close {
