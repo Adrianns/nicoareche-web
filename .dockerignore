@@ -22,3 +22,8 @@ README.md
 # Docker files (will be removed anyway)
 Dockerfile
 docker-compose.yml
+
+# Non-public files
+tests
+docs
+.env*
