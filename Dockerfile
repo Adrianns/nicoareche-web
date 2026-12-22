@@ -1,3 +1,11 @@
+FROM nginx:alpine AS regional
+WORKDIR /source
+COPY *.html ./
+COPY legal/ legal/
+COPY pages/ pages/
+COPY scripts/build-regions.sh ./
+RUN sh build-regions.sh /site
+
 # Use nginx alpine for a lightweight image
 FROM nginx:alpine
 
@@ -8,16 +16,10 @@ COPY nginx.conf /etc/nginx/nginx.conf
 COPY entrypoint.sh /entrypoint.sh
 RUN chmod +x /entrypoint.sh
 
-# Copy static files to nginx html directory
-COPY . /usr/share/nginx/html
-
-# Remove unnecessary files from the image
-RUN rm -f /usr/share/nginx/html/Dockerfile \
-    && rm -f /usr/share/nginx/html/nginx.conf \
-    && rm -f /usr/share/nginx/html/entrypoint.sh \
-    && rm -f /usr/share/nginx/html/.dockerignore \
-    && rm -rf /usr/share/nginx/html/.git \
-    && rm -rf /usr/share/nginx/html/.claude
+COPY --from=regional /site/ /site/
+COPY assets/ /static/assets/
+COPY css/ /static/css/
+COPY js/ /static/js/
 
 # Use entrypoint to handle PORT substitution
 ENTRYPOINT ["/entrypoint.sh"]
