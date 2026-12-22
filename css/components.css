@@ -812,3 +812,31 @@
   color: var(--color-text-muted);
   margin: 0;
 }
+
+#languageSwitch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .25rem;
+  color: var(--color-text-primary);
+  background: transparent;
+  border: 1px solid var(--glass-border);
+  border-radius: 1.4rem;
+  padding: .35rem;
+  min-height: 40px;
+  font-size: .8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#languageSwitch span { font-size: 1rem; }
+#languageSwitch:focus-visible { outline: 2px solid currentColor; }
+
+@media (max-width: 380px) {
+  .nav-container:has(#languageSwitch) .nav-logo { font-size: 14px; }
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  #languageSwitch + .nav-menu { gap: .25rem; }
+  #languageSwitch + .nav-menu .nav-link { padding-inline: .4rem; }
+}
