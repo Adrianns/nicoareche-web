@@ -4,6 +4,8 @@ COPY *.html ./
 COPY legal/ legal/
 COPY pages/ pages/
 COPY scripts/build-regions.sh ./
+COPY css/ css/
+COPY js/ js/
 COPY i18n/ i18n/
 COPY scripts/build-languages.py ./
 RUN sh build-regions.sh /site && python build-languages.py /site
